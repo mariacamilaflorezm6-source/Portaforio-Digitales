@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio Digital — Desarrollo de Contenidos Digitales y Multimediales. Actividades y proyectos del curso." />
+  <title>Portafolio Digital · Contenidos Digitales y Multimediales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portafolio.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV — Fixed navigation bar
+  ============================================================ -->
+  <nav class="navbar" id="navbar" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Inicio del portafolio">
+       
+        <span class="logo-text">Portafolio Digital</span>
+        
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#intro" class="nav-link">Introducción</a></li>
+        <li><a href="#semana1" class="nav-link">Semana 1</a></li>
+        <li><a href="#semana2" class="nav-link">Semana 2</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO — Main banner
+  ============================================================ -->
+  <header class="hero" id="hero" role="banner">
+    <!-- Decorative animated grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <!-- Decorative orbs -->
+    <div class="orb orb1" aria-hidden="true"></div>
+    <div class="orb orb2" aria-hidden="true"></div>
+    <div class="orb orb3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Portafolio Académico · 2026</p>
+      <h1 class="hero-title reveal delay-1">
+        Portafolio<br /><em>Digital</em>
+      </h1>
+      <p class="hero-course reveal delay-2">Desarrollo de Contenidos Digitales y Multimediales</p>
+      <div class="hero-divider reveal delay-3" aria-hidden="true"></div>
+      <p class="hero-sub reveal delay-3">Evidencias de aprendizaje · Proyectos · Reflexiones</p>
+      <a href="#intro" class="hero-cta reveal delay-4" aria-label="Ver portafolio completo">
+        Explorar portafolio
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Floating decorative tags -->
+    <div class="hero-tags" aria-hidden="true">
+      <span class="htag t1">HTML5</span>
+      <span class="htag t2">CSS3</span>
+      <span class="htag t3">Diseño</span>
+      <span class="htag t4">Multimedia</span>
+      <span class="htag t5">Genially</span>
+      <span class="htag t6">Canva</span>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ── INTRODUCCIÓN ─────────────────────────────────────── -->
+    <section id="intro" class="section" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="section-label reveal">
+          <span class="label-line" aria-hidden="true"></span>
+          <span>Introducción</span>
+          <span class="label-line" aria-hidden="true"></span>
+        </div>
+        <div class="intro-card reveal delay-1">
+          <div class="intro-quote-mark" aria-hidden="true">"</div>
+          <h2 id="intro-heading" class="sr-only">Introducción al portafolio</h2>
+          <p class="intro-text">
+            Este portafolio digital recopila las actividades, proyectos y aprendizajes desarrollados durante el curso de <strong>Desarrollo de Contenidos Digitales y Multimediales</strong>. Cada sección refleja el proceso de aprendizaje, las herramientas utilizadas y las habilidades adquiridas en el diseño y desarrollo de contenidos para entornos web.
+          </p>
+          
+    </section>
+
+    <!-- ── SEMANA 1 ──────────────────────────────────────────── -->
+    <section id="semana1" class="section" aria-labelledby="s1-heading">
+      <div class="container">
+
+        <div class="week-header reveal">
+          <div class="week-badge" aria-hidden="true">01</div>
+          <div class="week-title-block">
+            <span class="week-label">Semana 1</span>
+            <h2 id="s1-heading">Reflexión sobre los fundamentos de contenidos digitales y multimediales</h2>
+          </div>
+        </div>
+
+        <div class="activity-card reveal delay-1">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad principal</span>
+            <span class="activity-tool">Genially</span>
+          </div>
+          <p class="activity-desc">
+            En esta actividad se realizó una presentación en <strong>Genially</strong> sobre algunos conceptos básicos relacionados con los contenidos digitales y multimedia. Para desarrollarla, se investigaron temas como los fundamentos del diseño de contenidos digitales, los principios del diseño multimedia según la teoría de Mayer, las tendencias del diseño interactivo, el rol del programador y del usuario, el licenciamiento de contenidos y su importancia en la educación. Esta actividad permitió comprender de manera general estos conceptos y presentarlos de forma visual e interactiva.
+          </p>
+          <!-- Embedded Genially — altura fija para evitar pantalla negra -->
+          <div class="genially-wrapper">
+            <iframe
+              title="Reflexión sobre los fundamentos de contenidos digitales y multimediales."
+              frameborder="0"
+              src="https://view.genially.com/69b0ae7444b27c81d057de4c"
+              type="text/html"
+              allowscriptaccess="always"
+              allowfullscreen="true"
+              scrolling="yes"
+              allownetworking="all">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── SEMANA 2 ──────────────────────────────────────────── -->
+    <section id="semana2" class="section" aria-labelledby="s2-heading">
+      <div class="container">
+
+        <div class="week-header reveal">
+          <div class="week-badge" aria-hidden="true">02</div>
+          <div class="week-title-block">
+            <span class="week-label">Semana 2</span>
+            <h2 id="s2-heading">Creación de contenido digital mediante herramientas tecnológicas</h2>
+          </div>
+        </div>
+
+        <!-- ── Actividad 1 ── -->
+        <div class="activity-card reveal delay-1" id="act1">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad 1</span>
+            <span class="activity-tool">Video + Lluvia de ideas</span>
+          </div>
+          <h3 class="activity-title">Video Introductorio</h3>
+          <p class="activity-desc">
+            A partir del video presentado en clase como introducción al tema, se realizó una lluvia de ideas para identificar conceptos y aspectos importantes sobre el desarrollo de contenidos digitales.
+          </p>
+          <!-- Image: Ideas -->
+          <figure class="media-figure">
+            <img
+              src="img/Ideas.png"
+              alt="Mapa de lluvia de ideas sobre conceptos de contenidos digitales y multimediales elaborado en clase"
+              class="responsive-img"
+              loading="lazy"
+            />
+            <figcaption>Lluvia de ideas — Conceptos clave de contenidos digitales</figcaption>
+          </figure>
+        </div>
+
+        <!-- ── Actividad 2 ── -->
+        <div class="activity-card reveal delay-1" id="act2">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad 2</span>
+            <span class="activity-tool">Matriz + Infografía + Video</span>
+          </div>
+          <h3 class="activity-title">Diseño de Matriz de Planeación</h3>
+          <p class="activity-desc">
+            Se diseñó una matriz para organizar recursos educativos digitales, estableciendo objetivos de aprendizaje, medios digitales, propósitos pedagógicos y herramientas de producción.
+          </p>
+
+          <!-- Parte A -->
+          <div class="sub-activity">
+            <div class="sub-label">
+              <span class="sub-dot" aria-hidden="true"></span>
+              <h4>Parte A — Infografía Interactiva</h4>
+            </div>
+            <p class="activity-desc">
+              Se elaboró una infografía sobre el desarrollo de sistemas digitales y multimedia, mostrando sus etapas, elementos y aplicaciones.
+            </p>
+            <!-- Canva infografía embed -->
+            <div class="embed-wrapper" style="padding-top: 250%;">
+              <iframe
+                loading="lazy"
+                style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHBldMCWOo/hGnnVQXkLkQOpIeoirSEIg/view?embed"
+                allowfullscreen="allowfullscreen"
+                allow="fullscreen"
+                title="Infografía interactiva sobre desarrollo de sistemas digitales y multimedia">
+              </iframe>
+            </div>
+            <a href="https://www.canva.com/design/DAHBldMCWOo/hGnnVQXkLkQOpIeoirSEIg/view?utm_content=DAHBldMCWOo&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener noreferrer" class="embed-link">Ver Infografía en Canva ↗</a>
+          </div>
+
+          <!-- Parte B -->
+          <div class="sub-activity">
+            <div class="sub-label">
+              <span class="sub-dot" aria-hidden="true"></span>
+              <h4>Parte B — Video Educativo Corto</h4>
+            </div>
+            <p class="activity-desc">
+              En esta actividad se elaboró un video educativo donde se explican algunos aspectos del desarrollo de contenidos digitales y multimediales.
+            </p>
+            <div class="embed-wrapper embed-16-9">
+              <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/r-Yf-hkmHO4?si=f5a_mFo_-ptfcpap"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Actividad 3 ── -->
+        <div class="activity-card reveal delay-2" id="act3">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad 3</span>
+            <span class="activity-tool">Canva · IA</span>
+          </div>
+          <h3 class="activity-title">Inteligencia Artificial Generativa sobre Sostenibilidad</h3>
+          <p class="activity-desc">
+            Se elaboró una presentación en Canva sobre la <strong>Inteligencia Artificial y Sostenibilidad</strong>.
+          </p>
+          <!-- Canva IA+Sostenibilidad embed -->
+          <div class="embed-wrapper embed-16-9">
+            <iframe
+              loading="lazy"
+              style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+              src="https://www.canva.com/design/DAHCPVxaQl0/023DcUiYFx8IEoM_OapJkw/view?embed"
+              allowfullscreen="allowfullscreen"
+              allow="fullscreen"
+              title="Presentación sobre Inteligencia Artificial y Sostenibilidad en Canva">
+            </iframe>
+          </div>
+          <a href="https://www.canva.com/design/DAHCPVxaQl0/023DcUiYFx8IEoM_OapJkw/view?utm_content=DAHCPVxaQl0&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener noreferrer" class="embed-link">Ver Inteligencia Artificial y Sostenibilidad en Canva ↗</a>
+        </div>
+
+        <!-- ── Actividad 4 ── -->
+        <div class="activity-card reveal delay-2" id="act4">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad 4</span>
+            <span class="activity-tool">Scratch</span>
+          </div>
+          <h3 class="activity-title">Proyecto Scratch</h3>
+          <p class="activity-desc">
+            Mini proyecto Scratch con personaje animado y eventos interactivos.
+          </p>
+          <div class="scratch-wrapper">
+            <iframe
+              src="https://scratch.mit.edu/projects/1285972208/embed"
+              allowtransparency="true"
+              width="485"
+              height="402"
+              frameborder="0"
+              scrolling="no"
+              allowfullscreen
+              title="Mini proyecto en Scratch con personaje animado y eventos interactivos"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- ── Actividad 5 ── -->
+        <div class="activity-card reveal delay-2" id="act4">
+          <div class="activity-top">
+            <span class="activity-tag">Actividad 5</span>
+            <span class="activity-tool">APP INVENTOR</span>
+          </div>
+          <h3 class="activity-title">Proyecto APP INVENTOR</h3>
+          <p class="activity-desc">
+            Actividad de clase APP INVENTOR.
+          </p>
+          <div class="contenedor-app">
+            <a href="Mi_perimera_App.aia" download="NombreDeTuApp.aia" style="
+              background-color: #a333c8; 
+              color: white; 
+              padding: 10px 20px; 
+              text-decoration: none; 
+              border-radius: 5px;
+              font-family: sans-serif;">
+              Descargar Proyecto .aia
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo" aria-hidden="true">UNIDADES TECNOLOGICAS DE SANTANDER</span>
+        <p class="footer-title">Portafolio Digital</p>
+        <p class="footer-course">Desarrollo de Contenidos Digitales y Multimediales</p>
+      </div>
+      <div class="footer-info">
+        <p class="footer-student">Maria Florez</p>
+        <p class="footer-student">Santiago Figueroa</p>
+        <p class="footer-copy">© 2026 · Todos los derechos reservados</p>
+        <p class="footer-tech">Desarrollado con HTML5 · CSS3 · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT — Scroll reveal + Navbar + Mobile menu
+  ============================================================ -->
+  <script>
+    /* ── Navbar scroll behavior ── */
+    const navbar = document.getElementById('navbar');
+    let lastY = 0;
+
+    window.addEventListener('scroll', () => {
+      const currentY = window.scrollY;
+      if (currentY > 80) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      lastY = currentY;
+    });
+
+    /* ── Mobile menu toggle ── */
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close menu on link click
+    navLinks.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+
+    /* ── Scroll reveal (IntersectionObserver) ── */
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    /* ── Active nav link highlight ── */
+    const sections = document.querySelectorAll('section[id], header[id]');
+    const navAnchors = document.querySelectorAll('.nav-link');
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navAnchors.forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(s => sectionObserver.observe(s));
+  </script>
+
+</body>
+</html>
