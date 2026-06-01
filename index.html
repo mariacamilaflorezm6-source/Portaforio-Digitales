@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio Digital — Desarrollo de Contenidos Digitales y Multimediales. Santiago Figueroa y Camila Florez." />
+  <title>Portafolio Digital · Contenidos Digitales y Multimediales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portafolio.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <nav class="navbar" id="navbar" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo-link" aria-label="Ir a portada">
+        <span class="logo-text">Portafolio Digital</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#" class="nav-link" id="nav-portada-link" data-section="portada">Inicio</a></li>
+        <li class="nav-dd-wrap">
+          <button class="nav-link nav-fase-btn" id="nav-fase1-link" data-section="fase1">
+            Fase 1
+            <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="nav-dd-menu" id="dd-fase1">
+            <li><a href="#f1-genially" data-section="fase1">Actividad 1 — Reflexión sobre los fundamentos de contenidos digitales y multimediales</a></li>
+            <li><a href="#f1-video"    data-section="fase1">Actividad 2 — Video Introductorio</a></li>
+            <li><a href="#f1-matriz"   data-section="fase1">Actividad 3 — Diseño de Matriz de Planeación</a></li>
+            <li><a href="#f1-matriz"   data-section="fase1" class="dd-sub">Parte A — Infografía Interactiva</a></li>
+            <li><a href="#f1-matriz"   data-section="fase1" class="dd-sub">Parte B — Video Educativo Corto</a></li>
+            <li><a href="#f1-ia"       data-section="fase1">Actividad 4 — Inteligencia Artificial Generativa sobre Sostenibilidad</a></li>
+          </ul>
+        </li>
+        <li class="nav-dd-wrap">
+          <button class="nav-link nav-fase-btn" id="nav-fase2-link" data-section="fase2">
+            Fase 2
+            <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="nav-dd-menu" id="dd-fase2">
+            <li><a href="#p1-heading"      data-section="fase2">Actividad 1 — Diseño de prompts educativos</a></li>
+            <li><a href="#p1-heading"      data-section="fase2" class="dd-sub">Prompt 1 — Investigación Académica</a></li>
+            <li><a href="#p2-heading"      data-section="fase2" class="dd-sub">Prompt 2 — Rutinas de Estudio</a></li>
+            <li><a href="#p3-heading"      data-section="fase2" class="dd-sub">Prompt 3 — Ideas de Emprendimiento</a></li>
+            <li><a href="#p4-heading"      data-section="fase2" class="dd-sub">Prompt 4 — Tutor de Programación</a></li>
+            <li><a href="#f2-act2-heading" data-section="fase2">Actividad 2 — Recursos de texto con IA</a></li>
+            <li><a href="#rv-heading"      data-section="fase2">Actividad 3 — Recursos visuales con IA</a></li>
+            <li><a href="#f2-act4-heading" data-section="fase2">Actividad 4 — Actividad de programación creativa</a></li>
+            <li><a href="#f2-act5-heading" data-section="fase2">Actividad 5 — Ejercicio de personalización del aprendizaje</a></li>
+          </ul>
+        </li>
+        <li class="nav-dd-wrap">
+          <button class="nav-link nav-fase-btn" id="nav-fase3-link" data-section="fase3">
+            Fase 3
+            <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="nav-dd-menu" id="dd-fase3">
+            <li><a href="#f3-pdf"        data-section="fase3">Actividad 1 — Documento sobre Scratch</a></li>
+            <li><a href="#f3-ejercicios" data-section="fase3">Actividad 2 — Ejercicios básicos en Scratch</a></li>
+            <li><a href="#f3-proyecto"   data-section="fase3">Actividad 3 — Historia Interactiva</a></li>
+            <li><a href="#f3-capturas"   data-section="fase3">Actividad 4 — Capturas y documentación</a></li>
+          </ul>
+        </li>
+        <li class="nav-dd-wrap">
+          <button class="nav-link nav-fase-btn" id="nav-fase4-link" data-section="fase4">
+            Fase 4
+            <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="nav-dd-menu" id="dd-fase4">
+            <li><a href="#f4-marco"      data-section="fase4">Actividad 1 — Marco conceptual de App Inventor</a></li>
+            <li><a href="#f4-ejercicios" data-section="fase4">Actividad 2 — Ejercicios en App Inventor</a></li>
+            <li><a href="#f4-prototipo"  data-section="fase4">Actividad 3 — Prototipo de aplicación educativa</a></li>
+            <li><a href="#f4-capturas"   data-section="fase4">Actividad 4 — Capturas y explicación funcional</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       MAIN — todas las secciones como bloques
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- 
+         PORTADA / INICIO
+     -->
+    <div id="portada-block" class="sec-block active-block">
+
+      <section class="portada" aria-labelledby="portada-heading">
+        <!-- Fondo animado -->
+        <div class="portada-grid" aria-hidden="true"></div>
+        <div class="orb orb1" aria-hidden="true"></div>
+        <div class="orb orb2" aria-hidden="true"></div>
+        <div class="orb orb3" aria-hidden="true"></div>
+
+        <div class="portada-content">
+
+          <!-- Institución -->
+          <p class="portada-inst reveal">Unidades Tecnológicas de Santander</p>
+
+          <!-- Título del portafolio -->
+          <h1 id="portada-heading" class="portada-title reveal delay-1">
+            Portafolio<br /><em>Digital</em>
+          </h1>
+
+          <!-- Materia -->
+          <p class="portada-materia reveal delay-2">Desarrollo de Contenidos Digitales y Multimediales</p>
+
+          <div class="portada-divider reveal delay-2" aria-hidden="true"></div>
+
+          <!-- Info académica -->
+          <div class="portada-info reveal delay-3">
+            <div class="pi-item">
+              <span class="pi-label">Programa</span>
+              <span class="pi-value">Tecnología en Desarrollo de Sistemas Informáticos</span>
+            </div>
+            <div class="pi-divider" aria-hidden="true"></div>
+            <div class="pi-item">
+              <span class="pi-label">Semestre</span>
+              <span class="pi-value">5°</span>
+            </div>
+            <div class="pi-divider" aria-hidden="true"></div>
+            <div class="pi-item">
+              <span class="pi-label">Año</span>
+              <span class="pi-value">2026</span>
+            </div>
+          </div>
+
+          <!-- Estudiantes con foto compartida -->
+          <div class="portada-students reveal delay-4">
+            <div class="students-photo-card">
+              <img src="foto_estudiantes.jpg" alt="Santiago Figueroa y Camila Florez, estudiantes del curso Desarrollo de Contenidos Digitales y Multimediales" class="students-photo" />
+              <div class="students-names">
+                <div class="student-name-item">
+                  <span class="student-name">Santiago Figueroa</span>
+                  <span class="student-role">Estudiante</span>
+                </div>
+                <div class="students-separator" aria-hidden="true">·</div>
+                <div class="student-name-item">
+                  <span class="student-name">Camila Florez</span>
+                  <span class="student-role">Estudiante</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frase motivacional -->
+          <blockquote class="portada-frase reveal delay-4">
+            <span class="frase-comilla" aria-hidden="true">"</span>
+            La tecnología no reemplaza al ser humano; potencia su capacidad de crear, aprender y transformar el mundo.
+            <span class="frase-comilla close" aria-hidden="true">"</span>
+          </blockquote>
+
+          <!-- Resumen del portafolio -->
+          <div class="portada-resumen reveal delay-4">
+            <h2 class="resumen-title">Sobre este portafolio</h2>
+            <p>
+              Este portafolio digital recopila las actividades, proyectos y aprendizajes desarrollados a lo largo del curso de <strong>Desarrollo de Contenidos Digitales y Multimediales</strong>. A través de cuatro fases progresivas y una sección de diseño de prompts, se documentan los procesos de investigación, creación y reflexión sobre el uso de herramientas tecnológicas, inteligencia artificial y entornos de programación en contextos educativos. Cada sección evidencia el crecimiento académico y la apropiación de competencias digitales fundamentales para el siglo XXI.
+            </p>
+          </div>
+
+          <!-- Herramientas e IAs -->
+          <div class="portada-tools reveal delay-4">
+            <div class="tools-group">
+              <p class="tools-label">Herramientas utilizadas</p>
+              <div class="tools-chips">
+                <span class="meta-chip mc-tool">Canva</span>
+                <span class="meta-chip mc-tool">Genially</span>
+                <span class="meta-chip mc-tool">App Inventor</span>
+                <span class="meta-chip mc-tool">Scratch</span>
+                <span class="meta-chip mc-tool">YouTube</span>
+                <span class="meta-chip mc-tool">Renderforest</span>
+                <span class="meta-chip mc-tool">Pictory.ai</span>
+              </div>
+            </div>
+            <div class="tools-group">
+              <p class="tools-label">Inteligencias Artificiales</p>
+              <div class="tools-chips">
+                <span class="meta-chip mc-ai">Gemini</span>
+                <span class="meta-chip mc-ai">Claude</span>
+                <span class="meta-chip mc-ai">ChatGPT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <button class="portada-cta reveal delay-4" data-show="fase1">
+            Comenzar
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+        </div>
+      </section>
+
+    </div><!-- /portada-block -->
+
+
+    <!-- 
+         FASE 1
+     -->
+    <div id="fase1-block" class="sec-block sec-hidden" data-block="fase1">
+
+      <div class="fase-banner fase-banner-1">
+        <div class="container">
+          <span class="fase-num" aria-hidden="true">F1</span>
+          <div>
+            <p class="fase-label">Fase 1</p>
+            <h2 class="fase-banner-title">Fundamentos del Diseño Digital y Creación de Contenidos</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actividad: Reflexión Genially -->
+      <section id="f1-genially" class="section" aria-labelledby="f1g-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">01</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase1-color)">Actividad 1</span>
+              <h3 id="f1g-heading">Reflexión sobre los fundamentos de contenidos digitales y multimediales</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase1-dim);color:var(--fase1-color);border-color:rgba(234,179,8,0.25)">Actividad 1</span>
+              <span class="activity-tool">Genially</span>
+            </div>
+            <p class="activity-desc">
+              En esta actividad se realizó una presentación en <strong>Genially</strong> sobre algunos conceptos básicos relacionados con los contenidos digitales y multimedia. Se investigaron temas como los fundamentos del diseño de contenidos digitales, los principios del diseño multimedia según la teoría de Mayer, las tendencias del diseño interactivo, el rol del programador y del usuario, el licenciamiento de contenidos y su importancia en la educación.
+            </p>
+            <div class="genially-wrapper">
+              <iframe title="Reflexión sobre los fundamentos de contenidos digitales y multimediales."
+                frameborder="0" src="https://view.genially.com/69b0ae7444b27c81d057de4c"
+                type="text/html" allowscriptaccess="always" allowfullscreen="true"
+                scrolling="yes" allownetworking="all"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad: Video Introductorio -->
+      <section id="f1-video" class="section section-alt" aria-labelledby="f1v-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">02</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase1-color)">Actividad 2</span>
+              <h3 id="f1v-heading">Video Introductorio</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase1-dim);color:var(--fase1-color);border-color:rgba(234,179,8,0.25)">Actividad 2</span>
+              <span class="activity-tool">Video + Lluvia de ideas</span>
+            </div>
+            <p class="activity-desc">A partir del video presentado en clase como introducción al tema, se realizó una lluvia de ideas para identificar conceptos y aspectos importantes sobre el desarrollo de contenidos digitales.</p>
+            <figure class="media-figure">
+              <img src="img/Ideas.png" alt="Mapa de lluvia de ideas sobre conceptos de contenidos digitales elaborado en clase" class="responsive-img" loading="lazy"/>
+              <figcaption>Lluvia de ideas — Conceptos clave de contenidos digitales</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad: Matriz de Planeación -->
+      <section id="f1-matriz" class="section" aria-labelledby="f1m-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">03</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase1-color)">Actividad 3</span>
+              <h3 id="f1m-heading">Diseño de Matriz de Planeación</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase1-dim);color:var(--fase1-color);border-color:rgba(234,179,8,0.25)">Actividad 3</span>
+              <span class="activity-tool">Canva · YouTube</span>
+            </div>
+            <p class="activity-desc">Se diseñó una matriz para organizar recursos educativos digitales, estableciendo objetivos de aprendizaje, medios digitales, propósitos pedagógicos y herramientas de producción.</p>
+
+            <!-- Presentación Canva Matriz -->
+            <div class="sub-activity">
+              <div class="sub-label"><span class="sub-dot" style="background:var(--fase1-color)" aria-hidden="true"></span><h4>Presentación — Diseño de Matriz de Planeación</h4></div>
+              <div class="embed-wrapper embed-16-9">
+                <iframe loading="lazy" style="position:absolute;width:100%;height:100%;top:0;left:0;border:none;"
+                  src="https://www.canva.com/design/DAHBlXUHhWg/OKKqLVuNPrQkLF8sAepaDA/view?embed"
+                  allowfullscreen allow="fullscreen" title="Diseño de Matriz de Planeación en Canva"></iframe>
+              </div>
+              <a href="https://www.canva.com/design/DAHBlXUHhWg/OKKqLVuNPrQkLF8sAepaDA/view" target="_blank" rel="noopener noreferrer" class="embed-link">Ver en Canva ↗</a>
+            </div>
+
+            <!-- Parte A Infografía -->
+            <div class="sub-activity">
+              <div class="sub-label"><span class="sub-dot" style="background:var(--fase1-color)" aria-hidden="true"></span><h4>Parte A — Infografía Interactiva</h4></div>
+              <p class="activity-desc">Se elaboró una infografía sobre el desarrollo de sistemas digitales y multimedia, mostrando sus etapas, elementos y aplicaciones.</p>
+              <div class="embed-wrapper" style="padding-top:250%;">
+                <iframe loading="lazy" style="position:absolute;width:100%;height:100%;top:0;left:0;border:none;"
+                  src="https://www.canva.com/design/DAHBldMCWOo/hGnnVQXkLkQOpIeoirSEIg/view?embed"
+                  allowfullscreen allow="fullscreen" title="Infografía interactiva sobre desarrollo de sistemas digitales"></iframe>
+              </div>
+              <a href="https://www.canva.com/design/DAHBldMCWOo/hGnnVQXkLkQOpIeoirSEIg/view" target="_blank" rel="noopener noreferrer" class="embed-link">Ver Infografía en Canva ↗</a>
+            </div>
+
+            <!-- Parte B Video -->
+            <div class="sub-activity">
+              <div class="sub-label"><span class="sub-dot" style="background:var(--fase1-color)" aria-hidden="true"></span><h4>Parte B — Video Educativo Corto</h4></div>
+              <p class="activity-desc">Se elaboró un video educativo donde se explican algunos aspectos del desarrollo de contenidos digitales y multimediales.</p>
+              <div class="embed-wrapper embed-16-9">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/r-Yf-hkmHO4?si=f5a_mFo_-ptfcpap"
+                  title="Video educativo sobre desarrollo de contenidos digitales" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad: IA y Sostenibilidad -->
+      <section id="f1-ia" class="section section-alt" aria-labelledby="f1ia-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">04</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase1-color)">Actividad 4</span>
+              <h3 id="f1ia-heading">Inteligencia Artificial Generativa sobre Sostenibilidad</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase1-dim);color:var(--fase1-color);border-color:rgba(234,179,8,0.25)">Actividad 4</span>
+              <span class="activity-tool">Canva · IA</span>
+            </div>
+            <p class="activity-desc">Se elaboró una presentación en Canva sobre la <strong>Inteligencia Artificial y Sostenibilidad</strong>.</p>
+            <div class="embed-wrapper embed-16-9">
+              <iframe loading="lazy" style="position:absolute;width:100%;height:100%;top:0;left:0;border:none;"
+                src="https://www.canva.com/design/DAHCPVxaQl0/023DcUiYFx8IEoM_OapJkw/view?embed"
+                allowfullscreen allow="fullscreen" title="Presentación sobre IA y Sostenibilidad"></iframe>
+            </div>
+            <a href="https://www.canva.com/design/DAHCPVxaQl0/023DcUiYFx8IEoM_OapJkw/view" target="_blank" rel="noopener noreferrer" class="embed-link">Ver en Canva ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-nav">
+        <div class="container"><div class="bnav-inner">
+          <button class="bnav-btn bnav-top-btn" data-show="portada"> Inicio</button>
+          <button class="bnav-btn bnav-f2"      data-show="fase2">Fase 2 →</button>
+          <button class="bnav-btn bnav-f3"      data-show="fase3">Fase 3 →</button>
+          <button class="bnav-btn bnav-f4"      data-show="fase4">Fase 4 →</button>
+        </div></div>
+      </div>
+    </div><!-- /fase1-block -->
+
+
+    <!-- 
+         FASE 2
+     -->
+    <div id="fase2-block" class="sec-block sec-hidden" data-block="fase2">
+
+      <div class="fase-banner fase-banner-2">
+        <div class="container">
+          <span class="fase-num" aria-hidden="true">F2</span>
+          <div>
+            <p class="fase-label">Fase 2</p>
+            <h2 class="fase-banner-title">Inteligencia Artificial y Programación Educativa</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actividad 1 — Fase 2 -->
+      <section class="section" aria-labelledby="f2-intro-h">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" style="color:rgba(56,189,248,0.3)" aria-hidden="true">01</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Actividad 1</span>
+              <h3 id="f2-act1-title">Diseño de Prompts Educativos</h3>
+            </div>
+          </div>
+          <div class="prompt-concept-card reveal delay-1">
+            <p class="intro-text" id="f2-intro-h">
+              Un <strong>prompt educativo</strong> es una instrucción diseñada para guiar a una inteligencia artificial hacia la generación de contenido pedagógico útil y preciso. Cada prompt está construido bajo la siguiente anatomía:
+            </p>
+            <div class="prompt-anatomy">
+              <div class="anatomy-item">
+                <span class="anatomy-num">01</span>
+                <span class="anatomy-name">Rol</span>
+                <span class="anatomy-desc">¿Quién es la IA?</span>
+              </div>
+              <div class="anatomy-arrow">→</div>
+              <div class="anatomy-item">
+                <span class="anatomy-num">02</span>
+                <span class="anatomy-name">Contexto</span>
+                <span class="anatomy-desc">¿Para quién y para qué?</span>
+              </div>
+              <div class="anatomy-arrow">→</div>
+              <div class="anatomy-item">
+                <span class="anatomy-num">03</span>
+                <span class="anatomy-name">Tarea</span>
+                <span class="anatomy-desc">¿Qué debe hacer?</span>
+              </div>
+              <div class="anatomy-arrow">→</div>
+              <div class="anatomy-item">
+                <span class="anatomy-num">04</span>
+                <span class="anatomy-name">Formato</span>
+                <span class="anatomy-desc">¿Cómo debe responder?</span>
+              </div>
+              <div class="anatomy-arrow">→</div>
+              <div class="anatomy-item">
+                <span class="anatomy-num">05</span>
+                <span class="anatomy-name">Restricción</span>
+                <span class="anatomy-desc">¿Qué no debe hacer?</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prompt 1 -->
+      <section class="section section-alt" aria-labelledby="p1-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num act-num-prompts" aria-hidden="true">01</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Prompt 1</span>
+              <h3 id="p1-heading">Asistente de Investigación Académica</h3>
+            </div>
+          </div>
+
+          <div class="prompt-full-card reveal delay-1">
+
+            <div class="pfc-grid">
+
+              <!-- 01 Rol -->
+              <div class="pfc-block pfc-rol">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">01</span>
+                  <span class="pfc-title">Rol / Persona</span>
+                  <span class="pfc-badge">ROL</span>
+                </div>
+                <p>Actúa como un <strong>investigador académico experto</strong> en redacción universitaria y análisis de información.</p>
+              </div>
+
+              <!-- 02 Contexto -->
+              <div class="pfc-block pfc-contexto">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">02</span>
+                  <span class="pfc-title">Contexto</span>
+                  <span class="pfc-badge">CONTEXTO</span>
+                </div>
+                <p>El trabajo está dirigido a <strong>estudiantes universitarios</strong> que necesitan elaborar investigaciones claras, organizadas y con lenguaje académico formal.</p>
+              </div>
+
+              <!-- 03 Tarea -->
+              <div class="pfc-block pfc-tarea">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">03</span>
+                  <span class="pfc-title">Tarea / Instrucción</span>
+                  <span class="pfc-badge">TAREA</span>
+                </div>
+                <p>Realiza una investigación completa sobre <strong>"La importancia de la ética profesional en Ingeniería de Sistemas"</strong>, incluyendo:</p>
+                <ul class="pfc-list">
+                  <li>Introducción</li>
+                  <li>Desarrollo del tema</li>
+                  <li>Ejemplos reales</li>
+                  <li>Conclusión</li>
+                  <li>Bibliografía en normas APA</li>
+                </ul>
+              </div>
+
+              <!-- 04 Formato -->
+              <div class="pfc-block pfc-formato">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">04</span>
+                  <span class="pfc-title">Formato de Salida</span>
+                  <span class="pfc-badge">FORMATO</span>
+                </div>
+                <ul class="pfc-list">
+                  <li>Texto organizado por títulos y subtítulos</li>
+                  <li>Párrafos claros y académicos</li>
+                  <li>Bibliografía al final</li>
+                  <li>Extensión aproximada de 2 páginas</li>
+                </ul>
+              </div>
+
+              <!-- 05 Ejemplos -->
+              <div class="pfc-block pfc-ejemplos">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">05</span>
+                  <span class="pfc-title">Ejemplos (Few-Shot)</span>
+                  <span class="pfc-badge">EJEMPLOS</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Subtítulo ejemplo:</span>
+                  <span class="pfc-ex-value">"Responsabilidad ética en el manejo de datos"</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Conclusión ejemplo:</span>
+                  <span class="pfc-ex-value">"La ética profesional garantiza el uso responsable de la tecnología."</span>
+                </div>
+              </div>
+
+              <!-- 06 Restricciones -->
+              <div class="pfc-block pfc-restriccion">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">06</span>
+                  <span class="pfc-title">Restricciones</span>
+                  <span class="pfc-badge">RESTRICCIÓN</span>
+                </div>
+                <ul class="pfc-list pfc-list-restrict">
+                  <li>No copiar textos literales</li>
+                  <li>Usar lenguaje formal</li>
+                  <li>No usar información falsa</li>
+                  <li>Evitar párrafos demasiado largos</li>
+                </ul>
+              </div>
+
+            </div><!-- /pfc-grid -->
+
+            <!-- OUTPUT GENERADO -->
+            <div class="pfc-output">
+              <div class="pfc-output-header">
+                <span class="pfc-output-icon"></span>
+                <h4>Output Generado</h4>
+                <span class="pfc-output-tag">Generado con ChatGPT</span>
+              </div>
+              <div class="pfc-output-body">
+
+                <div class="out-section">
+                  <h5 class="out-h1">La importancia de la ética profesional en Ingeniería de Sistemas</h5>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Introducción</h6>
+                  <p>La ética profesional constituye un elemento fundamental en el ejercicio de la Ingeniería de Sistemas, debido a que esta disciplina tiene una relación directa con el manejo de información, el desarrollo tecnológico y la creación de soluciones digitales que impactan a la sociedad. En la actualidad, los ingenieros de sistemas participan en procesos relacionados con bases de datos, inteligencia artificial, ciberseguridad, redes de comunicación y desarrollo de software, áreas que requieren responsabilidad y compromiso profesional.</p>
+                  <p>El avance tecnológico ha generado múltiples beneficios para las organizaciones y las personas; sin embargo, también ha incrementado los riesgos relacionados con la privacidad, el uso indebido de la información y los ataques informáticos. Por esta razón, la ética profesional permite orientar las decisiones y acciones de los profesionales hacia prácticas responsables, transparentes y seguras.</p>
+                  <p>En este contexto, la ética en Ingeniería de Sistemas no solo se relaciona con el cumplimiento de normas y leyes, sino también con valores como la honestidad, la responsabilidad, el respeto y el compromiso social. Estos principios permiten garantizar que la tecnología sea utilizada de manera adecuada para el bienestar de la sociedad.</p>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Desarrollo del tema</h6>
+
+                  <h6 class="out-h3">Concepto de ética profesional</h6>
+                  <p>La ética profesional puede definirse como el conjunto de principios y valores que orientan el comportamiento de una persona dentro de su actividad laboral. En el caso de la Ingeniería de Sistemas, la ética regula la manera en que los profesionales desarrollan software, administran información y utilizan herramientas tecnológicas.</p>
+                  <p>Un ingeniero de sistemas debe actuar con responsabilidad en cada proyecto que realiza, evitando acciones que puedan afectar la seguridad de los usuarios o causar daños a las organizaciones. La toma de decisiones éticas es importante porque muchas veces los sistemas informáticos manejan información sensible y privada.</p>
+
+                  <h6 class="out-h3">Responsabilidad ética en el manejo de datos</h6>
+                  <p>Uno de los aspectos más importantes de la ética profesional en Ingeniería de Sistemas es el manejo adecuado de los datos. Actualmente, las empresas almacenan grandes cantidades de información personal, financiera y empresarial, por lo que los ingenieros tienen la responsabilidad de proteger dichos datos.</p>
+                  <p>El uso indebido de la información puede generar consecuencias graves, como robo de identidad, fraudes o pérdida de privacidad. Por esta razón, los profesionales deben implementar medidas de seguridad, respetar la confidencialidad y cumplir las normas de protección de datos.</p>
+
+                  <h6 class="out-h3">Ética en el desarrollo de software</h6>
+                  <p>El desarrollo de software también requiere principios éticos. Un sistema mal diseñado o inseguro puede ocasionar pérdidas económicas y afectar el funcionamiento de organizaciones enteras. Por ello, los ingenieros deben garantizar que los programas sean confiables, funcionales y seguros.</p>
+                  <p>La ética profesional implica evitar prácticas como el plagio de código, la copia ilegal de software o la manipulación de sistemas con fines maliciosos.</p>
+
+                  <h6 class="out-h3">Impacto social de la Ingeniería de Sistemas</h6>
+                  <p>La Ingeniería de Sistemas tiene un impacto directo en la vida cotidiana de las personas. Actualmente, gran parte de las actividades sociales, educativas y económicas dependen de la tecnología. Por esta razón, las decisiones tomadas por los ingenieros pueden beneficiar o perjudicar a la sociedad.</p>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Ejemplos reales</h6>
+
+                  <h6 class="out-h3">Caso Facebook y Cambridge Analytica</h6>
+                  <p>Uno de los casos más conocidos relacionados con la ética tecnológica ocurrió con Facebook y la empresa Cambridge Analytica. Millones de datos personales de usuarios fueron utilizados sin autorización para influir en campañas políticas. Este hecho generó preocupación mundial sobre la privacidad digital y el uso responsable de la información.</p>
+
+                  <h6 class="out-h3">Filtraciones de información empresarial</h6>
+                  <p>Muchas empresas han sufrido ataques informáticos debido a fallas de seguridad o malas prácticas en la administración de sistemas. En algunos casos, empleados con acceso privilegiado compartieron información confidencial de manera ilegal.</p>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Conclusión</h6>
+                  <p>La ética profesional en Ingeniería de Sistemas es fundamental para garantizar el uso responsable de la tecnología y la protección de la información. Actuar con ética permite fortalecer la confianza en los sistemas tecnológicos, prevenir riesgos relacionados con la seguridad informática y promover el respeto por los derechos digitales de las personas.</p>
+                  <p>En conclusión, la formación ética debe ser considerada un componente esencial en la preparación de todo ingeniero de sistemas, ya que el avance tecnológico requiere profesionales comprometidos con el bienestar social y el uso adecuado de la información.</p>
+                </div>
+
+                <div class="out-section out-biblio">
+                  <h6 class="out-h2">Bibliografía</h6>
+                  <ul class="out-bib-list">
+                    <li>COPNIA. (2024). <em>Régimen disciplinario y ética profesional en ingeniería</em>. Consejo Profesional Nacional de Ingeniería.</li>
+                    <li>IBM. (2023). <em>Importancia de la ciberseguridad y protección de datos</em>. IBM.</li>
+                    <li>Oracle. (2023). <em>Seguridad informática y manejo responsable de la información</em>. Oracle.</li>
+                    <li>Pressman, R. (2014). <em>Ingeniería del software: un enfoque práctico</em>. McGraw-Hill Education.</li>
+                    <li>Sommerville, I. (2016). <em>Ingeniería de software</em> (10.ª ed.). Pearson Education.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Prompt 2 -->
+      <section class="section" aria-labelledby="p2-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num act-num-prompts" aria-hidden="true">02</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Prompt 2</span>
+              <h3 id="p2-heading">Planificador de Rutinas de Estudio</h3>
+            </div>
+          </div>
+
+          <div class="prompt-full-card reveal delay-1">
+            <div class="pfc-grid">
+
+              <!-- 01 Rol -->
+              <div class="pfc-block pfc-rol">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">01</span>
+                  <span class="pfc-title">Rol / Persona</span>
+                  <span class="pfc-badge">ROL</span>
+                </div>
+                <p>Actúa como un <strong>asesor educativo experto</strong> en técnicas de estudio y organización del tiempo.</p>
+              </div>
+
+              <!-- 02 Contexto -->
+              <div class="pfc-block pfc-contexto">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">02</span>
+                  <span class="pfc-title">Contexto</span>
+                  <span class="pfc-badge">CONTEXTO</span>
+                </div>
+                <p>El usuario es un <strong>estudiante universitario</strong> que necesita mejorar su rendimiento académico y organizar mejor sus actividades diarias.</p>
+              </div>
+
+              <!-- 03 Tarea -->
+              <div class="pfc-block pfc-tarea">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">03</span>
+                  <span class="pfc-title">Tarea / Instrucción</span>
+                  <span class="pfc-badge">TAREA</span>
+                </div>
+                <p>Crea una <strong>rutina semanal de estudio equilibrada</strong> que incluya:</p>
+                <ul class="pfc-list">
+                  <li>Horarios de estudio</li>
+                  <li>Tiempo de descanso</li>
+                  <li>Espacios para tareas y proyectos</li>
+                  <li>Técnicas de concentración</li>
+                  <li>Recomendaciones para evitar la procrastinación</li>
+                </ul>
+              </div>
+
+              <!-- 04 Formato -->
+              <div class="pfc-block pfc-formato">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">04</span>
+                  <span class="pfc-title">Formato de Salida</span>
+                  <span class="pfc-badge">FORMATO</span>
+                </div>
+                <ul class="pfc-list">
+                  <li>Tabla organizada por días</li>
+                  <li>Horarios claros</li>
+                  <li>Consejos adicionales al final</li>
+                  <li>Diseño fácil de leer</li>
+                </ul>
+              </div>
+
+              <!-- 05 Ejemplos -->
+              <div class="pfc-block pfc-ejemplos">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">05</span>
+                  <span class="pfc-title">Ejemplos (Few-Shot)</span>
+                  <span class="pfc-badge">EJEMPLOS</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Bloque de estudio:</span>
+                  <span class="pfc-ex-value">4:00 PM – 5:30 PM → Programación</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Bloque de descanso:</span>
+                  <span class="pfc-ex-value">5:30 PM – 6:00 PM → Descanso</span>
+                </div>
+              </div>
+
+              <!-- 06 Restricciones -->
+              <div class="pfc-block pfc-restriccion">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">06</span>
+                  <span class="pfc-title">Restricciones</span>
+                  <span class="pfc-badge">RESTRICCIÓN</span>
+                </div>
+                <ul class="pfc-list pfc-list-restrict">
+                  <li>No crear horarios excesivos</li>
+                  <li>Incluir descansos obligatorios</li>
+                  <li>Mantener equilibrio entre estudio y tiempo libre</li>
+                  <li>Usar lenguaje motivador y claro</li>
+                </ul>
+              </div>
+
+            </div><!-- /pfc-grid -->
+
+            <!-- OUTPUT GENERADO -->
+            <div class="pfc-output">
+              <div class="pfc-output-header">
+                <span class="pfc-output-icon"></span>
+                <h4>Output Generado</h4>
+                <span class="pfc-output-tag">Generado con ChatGPT</span>
+              </div>
+              <div class="pfc-output-body">
+
+                <div class="out-section">
+                  <h5 class="out-h1">Rutina Semanal de Estudio Universitario</h5>
+                </div>
+
+                <!-- Tabla semanal -->
+                <div class="out-section">
+                  <h6 class="out-h2"> Horario Semanal</h6>
+                  <div class="out-table-wrapper">
+                    <table class="out-table">
+                      <thead>
+                        <tr>
+                          <th>Día</th>
+                          <th>Horario</th>
+                          <th>Actividad</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr class="out-day-row"><td rowspan="4"><strong>Lunes</strong></td><td>4:00 PM – 5:30 PM</td><td class="out-study"> Estudio de Programación</td></tr>
+                        <tr><td>5:30 PM – 6:00 PM</td><td class="out-rest"> Descanso</td></tr>
+                        <tr><td>6:00 PM – 7:00 PM</td><td class="out-task"> Desarrollo de tareas</td></tr>
+                        <tr><td>7:00 PM – 8:00 PM</td><td class="out-free"> Tiempo libre / Cena</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td rowspan="4"><strong>Martes</strong></td><td>3:30 PM – 5:00 PM</td><td class="out-study"> Lectura y repaso de clases</td></tr>
+                        <tr><td>5:00 PM – 5:30 PM</td><td class="out-rest"> Descanso</td></tr>
+                        <tr><td>5:30 PM – 7:00 PM</td><td class="out-task"> Proyectos universitarios</td></tr>
+                        <tr><td>7:00 PM – 8:00 PM</td><td class="out-free"> Actividad recreativa</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td rowspan="4"><strong>Miércoles</strong></td><td>4:00 PM – 5:30 PM</td><td class="out-study"> Práctica de ejercicios</td></tr>
+                        <tr><td>5:30 PM – 6:00 PM</td><td class="out-rest"> Descanso</td></tr>
+                        <tr><td>6:00 PM – 7:00 PM</td><td class="out-task"> Organización de apuntes</td></tr>
+                        <tr><td>7:00 PM – 8:00 PM</td><td class="out-free"> Tiempo personal</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td rowspan="4"><strong>Jueves</strong></td><td>3:30 PM – 5:00 PM</td><td class="out-study"> Investigación académica</td></tr>
+                        <tr><td>5:00 PM – 5:30 PM</td><td class="out-rest"> Descanso</td></tr>
+                        <tr><td>5:30 PM – 7:00 PM</td><td class="out-task"> Avance de proyectos</td></tr>
+                        <tr><td>7:00 PM – 8:00 PM</td><td class="out-free"> Relajación</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td rowspan="4"><strong>Viernes</strong></td><td>4:00 PM – 5:00 PM</td><td class="out-study"> Repaso general semanal</td></tr>
+                        <tr><td>5:00 PM – 5:30 PM</td><td class="out-rest"> Descanso</td></tr>
+                        <tr><td>5:30 PM – 6:30 PM</td><td class="out-task"> Entrega de tareas pendientes</td></tr>
+                        <tr><td>6:30 PM en adelante</td><td class="out-free"> Tiempo libre</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td rowspan="2"><strong>Sábado</strong></td><td>9:00 AM – 11:00 AM</td><td class="out-study"> Estudio ligero y lectura</td></tr>
+                        <tr><td>11:00 AM – 12:00 PM</td><td class="out-free"> Descanso / Recreación</td></tr>
+
+                        <tr class="out-day-sep"><td colspan="3"></td></tr>
+
+                        <tr class="out-day-row"><td><strong>Domingo</strong></td><td>Flexible</td><td class="out-free"> Descanso, organización semanal y preparación para clases</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <!-- Leyenda -->
+                <div class="out-legend">
+                  <span class="legend-item legend-study"> Estudio</span>
+                  <span class="legend-item legend-rest"> Descanso</span>
+                  <span class="legend-item legend-task"> Tareas</span>
+                  <span class="legend-item legend-free"> Tiempo libre</span>
+                </div>
+
+                <!-- Técnicas -->
+                <div class="out-section">
+                  <h6 class="out-h2"> Técnicas de Concentración</h6>
+                  <ul class="out-tips-list">
+                    <li><span class="out-tip-icon">⏱</span><span><strong>Técnica Pomodoro:</strong> estudiar 25 minutos y descansar 5 minutos.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Mantener el celular en modo silencio durante el estudio.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Estudiar en un lugar limpio y ordenado.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Priorizar tareas importantes antes de actividades recreativas.</span></li>
+                  </ul>
+                </div>
+
+                <!-- Procrastinación -->
+                <div class="out-section">
+                  <h6 class="out-h2"> Recomendaciones para Evitar la Procrastinación</h6>
+                  <ul class="out-tips-list">
+                    <li><span class="out-tip-icon"></span><span>Crear metas pequeñas y alcanzables cada día.</span></li>
+                    <li><span class="out-tip-icon">⏰</span><span>Usar alarmas o recordatorios.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Evitar estudiar en la cama o frente al televisor.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Recompensarte después de completar tareas importantes.</span></li>
+                    <li><span class="out-tip-icon"></span><span>Organizar las actividades desde la noche anterior.</span></li>
+                  </ul>
+                </div>
+
+                <!-- Consejo final -->
+                <div class="out-consejo">
+                  <span class="out-consejo-icon"></span>
+                  <p><strong>Consejo Final:</strong> Mantener una rutina equilibrada ayuda a mejorar el rendimiento académico sin afectar el descanso ni el bienestar personal. La constancia es más importante que estudiar muchas horas seguidas.</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Prompt 3 -->
+      <section class="section section-alt" aria-labelledby="p3-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num act-num-prompts" aria-hidden="true">03</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Prompt 3</span>
+              <h3 id="p3-heading">Generador de Ideas de Emprendimiento</h3>
+            </div>
+          </div>
+
+          <div class="prompt-full-card reveal delay-1">
+            <div class="pfc-grid">
+
+              <!-- 01 Rol -->
+              <div class="pfc-block pfc-rol">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">01</span>
+                  <span class="pfc-title">Rol / Persona</span>
+                  <span class="pfc-badge">ROL</span>
+                </div>
+                <p>Actúa como un <strong>consultor experto en emprendimiento</strong> e innovación digital.</p>
+              </div>
+
+              <!-- 02 Contexto -->
+              <div class="pfc-block pfc-contexto">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">02</span>
+                  <span class="pfc-title">Contexto</span>
+                  <span class="pfc-badge">CONTEXTO</span>
+                </div>
+                <p>El usuario desea encontrar <strong>ideas de negocio modernas, rentables</strong> y adaptadas a las necesidades actuales del mercado.</p>
+              </div>
+
+              <!-- 03 Tarea -->
+              <div class="pfc-block pfc-tarea">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">03</span>
+                  <span class="pfc-title">Tarea / Instrucción</span>
+                  <span class="pfc-badge">TAREA</span>
+                </div>
+                <p>Genera <strong>5 ideas de emprendimiento tecnológico</strong> para estudiantes universitarios con baja inversión. Para cada idea explica:</p>
+                <ul class="pfc-list">
+                  <li>Nombre del proyecto</li>
+                  <li>Problema que resuelve</li>
+                  <li>Público objetivo</li>
+                  <li>Herramientas necesarias</li>
+                  <li>Forma de generar ingresos</li>
+                </ul>
+              </div>
+
+              <!-- 04 Formato -->
+              <div class="pfc-block pfc-formato">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">04</span>
+                  <span class="pfc-title">Formato de Salida</span>
+                  <span class="pfc-badge">FORMATO</span>
+                </div>
+                <ul class="pfc-list">
+                  <li>Tabla organizada</li>
+                  <li>Explicaciones cortas y claras</li>
+                  <li>Nivel de dificultad de cada idea</li>
+                </ul>
+              </div>
+
+              <!-- 05 Ejemplos -->
+              <div class="pfc-block pfc-ejemplos">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">05</span>
+                  <span class="pfc-title">Ejemplos (Few-Shot)</span>
+                  <span class="pfc-badge">EJEMPLOS</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Idea:</span>
+                  <span class="pfc-ex-value">Plataforma de tutorías virtuales</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Público:</span>
+                  <span class="pfc-ex-value">Estudiantes de secundaria y universidad</span>
+                </div>
+                <div class="pfc-example-item">
+                  <span class="pfc-ex-label">Monetización:</span>
+                  <span class="pfc-ex-value">Suscripciones mensuales</span>
+                </div>
+              </div>
+
+              <!-- 06 Restricciones -->
+              <div class="pfc-block pfc-restriccion">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">06</span>
+                  <span class="pfc-title">Restricciones</span>
+                  <span class="pfc-badge">RESTRICCIÓN</span>
+                </div>
+                <ul class="pfc-list pfc-list-restrict">
+                  <li>No repetir ideas</li>
+                  <li>Evitar negocios ilegales o poco éticos</li>
+                  <li>Usar ideas realistas y actuales</li>
+                  <li>Explicar de forma sencilla</li>
+                </ul>
+              </div>
+
+            </div><!-- /pfc-grid -->
+
+            <!-- OUTPUT GENERADO -->
+            <div class="pfc-output">
+              <div class="pfc-output-header">
+                <span class="pfc-output-icon"></span>
+                <h4>Output Generado</h4>
+                <span class="pfc-output-tag">Generado con ChatGPT</span>
+              </div>
+              <div class="pfc-output-body">
+
+                <div class="out-section">
+                  <h5 class="out-h1">Generador de Ideas de Emprendimiento</h5>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">5 Ideas de Emprendimiento Tecnológico</h6>
+                  <div class="out-table-wrapper">
+                    <table class="out-table out-table-emp">
+                      <thead>
+                        <tr>
+                          <th>Proyecto</th>
+                          <th>Problema que Resuelve</th>
+                          <th>Público Objetivo</th>
+                          <th>Herramientas</th>
+                          <th>Ingresos</th>
+                          <th>Dificultad</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td class="emp-name"><strong>StudyMatch</strong></td>
+                          <td>Dificultad para encontrar compañeros de estudio o trabajo en grupo.</td>
+                          <td>Estudiantes universitarios</td>
+                          <td class="emp-tools">Figma · Firebase · React · Google Meet API</td>
+                          <td>Suscripción premium y anuncios educativos</td>
+                          <td><span class="emp-level emp-media">Media</span></td>
+                        </tr>
+                        <tr>
+                          <td class="emp-name"><strong>EcoFood App</strong></td>
+                          <td>Desperdicio de comida en restaurantes y cafeterías.</td>
+                          <td>Jóvenes y estudiantes</td>
+                          <td class="emp-tools">Flutter · MySQL · APIs de mapas</td>
+                          <td>Comisión por pedidos y publicidad local</td>
+                          <td><span class="emp-level emp-media">Media</span></td>
+                        </tr>
+                        <tr>
+                          <td class="emp-name"><strong>Resume AI</strong></td>
+                          <td>Los estudiantes no saben crear hojas de vida profesionales.</td>
+                          <td>Universitarios y recién graduados</td>
+                          <td class="emp-tools">OpenAI API · HTML/CSS · Node.js</td>
+                          <td>Plan gratuito y versión premium</td>
+                          <td><span class="emp-level emp-baja">Baja</span></td>
+                        </tr>
+                        <tr>
+                          <td class="emp-name"><strong>ClassNotes Cloud</strong></td>
+                          <td>Pérdida y desorganización de apuntes académicos.</td>
+                          <td>Estudiantes de colegio y universidad</td>
+                          <td class="emp-tools">Supabase · React · Almacenamiento en la nube</td>
+                          <td>Suscripción mensual</td>
+                          <td><span class="emp-level emp-baja">Baja</span></td>
+                        </tr>
+                        <tr>
+                          <td class="emp-name"><strong>FitCampus</strong></td>
+                          <td>Falta de organización en hábitos saludables para estudiantes.</td>
+                          <td>Universitarios con poco tiempo</td>
+                          <td class="emp-tools">App móvil · Firebase · Notificaciones push</td>
+                          <td>Membresías y alianzas con gimnasios</td>
+                          <td><span class="emp-level emp-media">Media</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Explicación de cada idea</h6>
+                  <div class="emp-cards">
+                    <div class="emp-card">
+                      <div class="emp-card-header"><span class="emp-card-num">01</span><h6>StudyMatch</h6></div>
+                      <p>Aplicación que conecta estudiantes con intereses académicos similares para crear grupos de estudio virtuales o presenciales.</p>
+                    </div>
+                    <div class="emp-card">
+                      <div class="emp-card-header"><span class="emp-card-num">02</span><h6>EcoFood App</h6></div>
+                      <p>Plataforma donde restaurantes venden comida sobrante en buen estado a precios más bajos para evitar desperdicios.</p>
+                    </div>
+                    <div class="emp-card">
+                      <div class="emp-card-header"><span class="emp-card-num">03</span><h6>Resume AI</h6></div>
+                      <p>Herramienta que utiliza inteligencia artificial para generar hojas de vida modernas y profesionales automáticamente.</p>
+                    </div>
+                    <div class="emp-card">
+                      <div class="emp-card-header"><span class="emp-card-num">04</span><h6>ClassNotes Cloud</h6></div>
+                      <p>Sistema en línea para guardar, organizar y compartir apuntes desde cualquier dispositivo.</p>
+                    </div>
+                    <div class="emp-card">
+                      <div class="emp-card-header"><span class="emp-card-num">05</span><h6>FitCampus</h6></div>
+                      <p>Aplicación enfocada en rutinas rápidas, alimentación y seguimiento de hábitos saludables para estudiantes ocupados.</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Prompt 4 -->
+      <section class="section" aria-labelledby="p4-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num act-num-prompts" aria-hidden="true">04</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Prompt 4</span>
+              <h3 id="p4-heading">Tutor de Programación</h3>
+            </div>
+          </div>
+
+          <div class="prompt-full-card reveal delay-1">
+            <div class="pfc-grid">
+
+              <!-- 01 Rol -->
+              <div class="pfc-block pfc-rol">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">01</span>
+                  <span class="pfc-title">Rol / Persona</span>
+                  <span class="pfc-badge">ROL</span>
+                </div>
+                <p>Actúa como un <strong>profesor experto en programación</strong> y desarrollo de software para principiantes.</p>
+              </div>
+
+              <!-- 02 Contexto -->
+              <div class="pfc-block pfc-contexto">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">02</span>
+                  <span class="pfc-title">Contexto</span>
+                  <span class="pfc-badge">CONTEXTO</span>
+                </div>
+                <p>La explicación está dirigida a <strong>estudiantes que están aprendiendo</strong> lógica de programación y desarrollo de aplicaciones.</p>
+              </div>
+
+              <!-- 03 Tarea -->
+              <div class="pfc-block pfc-tarea">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">03</span>
+                  <span class="pfc-title">Tarea / Instrucción</span>
+                  <span class="pfc-badge">TAREA</span>
+                </div>
+                <p>Explica paso a paso cómo crear un <strong>programa en Java</strong> que solicite dos números y muestre:</p>
+                <ul class="pfc-list">
+                  <li>Suma</li>
+                  <li>Resta</li>
+                  <li>Multiplicación</li>
+                  <li>División</li>
+                </ul>
+                <p style="margin-top:0.6rem;font-size:0.85rem;">Incluye explicación del código y buenas prácticas básicas.</p>
+              </div>
+
+              <!-- 04 Formato -->
+              <div class="pfc-block pfc-formato">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">04</span>
+                  <span class="pfc-title">Formato de Salida</span>
+                  <span class="pfc-badge">FORMATO</span>
+                </div>
+                <ul class="pfc-list">
+                  <li>Código completo</li>
+                  <li>Explicación línea por línea</li>
+                  <li>Resultado esperado en consola</li>
+                  <li>Comentarios dentro del código</li>
+                </ul>
+              </div>
+
+              <!-- 05 Ejemplos -->
+              <div class="pfc-block pfc-ejemplos">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">05</span>
+                  <span class="pfc-title">Ejemplos (Few-Shot)</span>
+                  <span class="pfc-badge">EJEMPLOS</span>
+                </div>
+                <div class="pfc-io-wrapper">
+                  <div class="pfc-io-block pfc-io-input">
+                    <span class="pfc-io-label">Entrada</span>
+                    <span>Número 1: <strong>10</strong></span>
+                    <span>Número 2: <strong>5</strong></span>
+                  </div>
+                  <div class="pfc-io-arrow">→</div>
+                  <div class="pfc-io-block pfc-io-output">
+                    <span class="pfc-io-label">Salida</span>
+                    <span>Suma: <strong>15</strong></span>
+                    <span>Resta: <strong>5</strong></span>
+                    <span>Multiplicación: <strong>50</strong></span>
+                    <span>División: <strong>2</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 06 Restricciones -->
+              <div class="pfc-block pfc-restriccion">
+                <div class="pfc-block-header">
+                  <span class="pfc-num">06</span>
+                  <span class="pfc-title">Restricciones</span>
+                  <span class="pfc-badge">RESTRICCIÓN</span>
+                </div>
+                <ul class="pfc-list pfc-list-restrict">
+                  <li>Usar sintaxis correcta de Java</li>
+                  <li>No usar temas avanzados</li>
+                  <li>Explicar de forma sencilla</li>
+                  <li>El código debe funcionar correctamente</li>
+                </ul>
+              </div>
+
+            </div><!-- /pfc-grid -->
+
+            <!-- OUTPUT GENERADO -->
+            <div class="pfc-output">
+              <div class="pfc-output-header">
+                <span class="pfc-output-icon"></span>
+                <h4>Output Generado</h4>
+                <span class="pfc-output-tag">Generado con ChatGPT</span>
+              </div>
+              <div class="pfc-output-body">
+
+                <div class="out-section">
+                  <h5 class="out-h1">Programa en Java: Operaciones Básicas con Dos Números</h5>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Objetivo del Programa</h6>
+                  <ul class="out-tips-list">
+                    <li><span class="out-tip-icon">›</span><span>Solicitar dos números al usuario.</span></li>
+                    <li><span class="out-tip-icon">›</span><span>Realizar: Suma, Resta, Multiplicación y División.</span></li>
+                    <li><span class="out-tip-icon">›</span><span>Mostrar los resultados en consola.</span></li>
+                  </ul>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Código Completo en Java</h6>
+                  <div class="code-block">
+                    <div class="code-header">
+                      <span class="code-lang">Java</span>
+                      <span class="code-file">OperacionesBasicas.java</span>
+                    </div>
+                    <pre class="code-pre"><code><span class="code-comment">// Importamos la clase Scanner para leer datos del teclado</span>
+<span class="code-keyword">import</span> java.util.Scanner;
+
+<span class="code-comment">// Clase principal del programa</span>
+<span class="code-keyword">public class</span> <span class="code-class">OperacionesBasicas</span> {
+
+    <span class="code-keyword">public static void</span> <span class="code-method">main</span>(String[] args) {
+
+        Scanner entrada = <span class="code-keyword">new</span> Scanner(System.in);
+
+        <span class="code-keyword">double</span> numero1;
+        <span class="code-keyword">double</span> numero2;
+
+        System.out.print(<span class="code-string">"Ingrese el primer número: "</span>);
+        numero1 = entrada.nextDouble();
+
+        System.out.print(<span class="code-string">"Ingrese el segundo número: "</span>);
+        numero2 = entrada.nextDouble();
+
+        <span class="code-keyword">double</span> suma           = numero1 + numero2;
+        <span class="code-keyword">double</span> resta          = numero1 - numero2;
+        <span class="code-keyword">double</span> multiplicacion = numero1 * numero2;
+        <span class="code-keyword">double</span> division       = numero1 / numero2;
+
+        System.out.println(<span class="code-string">"
+--- RESULTADOS ---"</span>);
+        System.out.println(<span class="code-string">"Suma: "</span>           + suma);
+        System.out.println(<span class="code-string">"Resta: "</span>          + resta);
+        System.out.println(<span class="code-string">"Multiplicación: "</span> + multiplicacion);
+        System.out.println(<span class="code-string">"División: "</span>       + division);
+
+        entrada.close();
+    }
+}</code></pre>
+                  </div>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Explicación Línea por Línea</h6>
+                  <div class="code-explain-list">
+                    <div class="ce-item"><div class="ce-code"><code>import java.util.Scanner;</code></div><p>Importa la clase Scanner para leer datos del usuario desde el teclado.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>public class OperacionesBasicas</code></div><p>Define la clase principal. El archivo debe llamarse <strong>OperacionesBasicas.java</strong>.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>public static void main(String[] args)</code></div><p>Punto de inicio del programa. Java comienza a ejecutar desde aquí.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>Scanner entrada = new Scanner(System.in);</code></div><p>Crea el objeto <strong>entrada</strong> para capturar datos del teclado.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>double numero1; / double numero2;</code></div><p><strong>double</strong> almacena números con decimales. Dos variables para los números ingresados.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>double suma = numero1 + numero2;</code></div><p>Suma ambos números. El mismo patrón aplica para resta, multiplicación y división.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>System.out.println("Suma: " + suma);</code></div><p>Muestra el resultado en consola.</p></div>
+                    <div class="ce-item"><div class="ce-code"><code>entrada.close();</code></div><p>Libera recursos del programa. Buena práctica en Java.</p></div>
+                  </div>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Resultado Esperado en Consola</h6>
+                  <div class="console-wrapper">
+                    <div class="console-header">
+                      <span class="console-dot d1"></span>
+                      <span class="console-dot d2"></span>
+                      <span class="console-dot d3"></span>
+                      <span class="console-title">Consola — Java</span>
+                    </div>
+                    <pre class="console-body"><span class="console-input">Ingrese el primer número: </span><span class="console-value">10</span>
+<span class="console-input">Ingrese el segundo número: </span><span class="console-value">5</span>
+<span class="console-separator">--- RESULTADOS ---</span>
+<span class="console-output">Suma:             <strong>15.0</strong></span>
+<span class="console-output">Resta:            <strong>5.0</strong></span>
+<span class="console-output">Multiplicación:   <strong>50.0</strong></span>
+<span class="console-output">División:         <strong>2.0</strong></span></pre>
+                  </div>
+                </div>
+
+                <div class="out-section">
+                  <h6 class="out-h2">Buenas Prácticas</h6>
+                  <div class="buenas-grid">
+                    <div class="buena-card"><h6>Nombres claros</h6><p>Usa nombres descriptivos: <code>numero1</code>, <code>multiplicacion</code>.</p></div>
+                    <div class="buena-card"><h6>Comentar el código</h6><p>Los comentarios ayudan a entender: <code>// Operaciones matemáticas</code></p></div>
+                    <div class="buena-card"><h6>Cerrar Scanner</h6><p><code>entrada.close();</code> evita desperdicio de memoria.</p></div>
+                    <div class="buena-card"><h6>Código ordenado</h6><p>Separa: entrada de datos, procesos y salida de resultados.</p></div>
+                  </div>
+                </div>
+
+                <div class="out-consejo">
+                  <p><strong>Conclusión:</strong> Este programa permite practicar variables, entrada de datos, operaciones matemáticas, uso de Scanner y salida en consola. Es uno de los ejercicios más importantes para comenzar a aprender programación en Java.</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad 2 — Recursos de texto con IA -->
+      <section class="section section-alt" aria-labelledby="f2-act2-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" style="color:rgba(56,189,248,0.3)" aria-hidden="true">02</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Actividad 2</span>
+              <h3 id="f2-act2-heading">Recursos de Texto con IA</h3>
+            </div>
+          </div>
+
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase2-dim);color:var(--fase2-color);border-color:rgba(56,189,248,0.25)">Actividad 2</span>
+              <span class="activity-tool">ChatGPT · Gemini</span>
+            </div>
+            <p class="activity-desc">Textos explicativos, resúmenes o guías de estudio generados con IA y editados pedagógicamente. Mínimo 2 recursos con reflexión de uso.</p>
+
+            <!-- Recurso 1 -->
+            <div class="recurso-texto">
+              <div class="recurso-header">
+                <span class="recurso-num">Recurso 1</span>
+                <h4>Guía de Estudio — Ciberseguridad en la Vida Cotidiana</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <div class="out-section">
+                  <h6 class="out-h3">¿Qué es la ciberseguridad?</h6>
+                  <p>La ciberseguridad es el conjunto de prácticas, herramientas y medidas destinadas a proteger sistemas informáticos, redes y datos contra accesos no autorizados, ataques o robos de información.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">Importancia de la ciberseguridad</h6>
+                  <p>Actualmente gran parte de nuestras actividades se realizan en internet: estudiar, trabajar, comprar y comunicarnos. Por esta razón, proteger la información personal es fundamental para evitar fraudes y pérdidas de datos.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">Principales amenazas</h6>
+                  <ul class="recurso-list">
+                    <li><strong>Phishing:</strong> correos o mensajes falsos que buscan obtener información personal.</li>
+                    <li><strong>Malware:</strong> programas maliciosos que dañan dispositivos.</li>
+                    <li>Robo de contraseñas.</li>
+                    <li>Suplantación de identidad.</li>
+                  </ul>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">Recomendaciones básicas</h6>
+                  <ul class="recurso-list">
+                    <li>Utilizar contraseñas seguras.</li>
+                    <li>Activar la autenticación en dos pasos.</li>
+                    <li>Mantener actualizado el sistema operativo.</li>
+                    <li>No abrir enlaces sospechosos.</li>
+                  </ul>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">Conclusión</h6>
+                  <p>La ciberseguridad es una responsabilidad compartida entre usuarios y organizaciones. Adoptar buenas prácticas digitales ayuda a proteger la información y reducir riesgos en línea.</p>
+                </div>
+                <div class="recurso-reflexion">
+                  <span class="reflexion-label">Reflexión de uso</span>
+                  <p>La inteligencia artificial fue utilizada para generar una estructura inicial de la guía de estudio. Posteriormente se revisó el contenido para asegurar que la información fuera clara y adecuada para estudiantes universitarios. El uso de IA permitió organizar los conceptos principales de forma rápida y eficiente.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recurso 2 -->
+            <div class="recurso-texto">
+              <div class="recurso-header">
+                <span class="recurso-num">Recurso 2</span>
+                <h4>Resumen Educativo — Computación en la Nube (Cloud Computing)</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <div class="out-section">
+                  <h6 class="out-h3">Resumen</h6>
+                  <p>La computación en la nube es una tecnología que permite almacenar, procesar y acceder a información a través de internet sin depender completamente de dispositivos físicos locales.</p>
+                  <p>Actualmente empresas, universidades y usuarios utilizan servicios en la nube para guardar documentos, ejecutar aplicaciones y compartir información en tiempo real.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">Ventajas principales</h6>
+                  <ul class="recurso-list">
+                    <li>Acceso a los datos desde cualquier lugar.</li>
+                    <li>Reducción de costos en infraestructura tecnológica.</li>
+                    <li>Mayor capacidad de almacenamiento.</li>
+                    <li>Facilidad para trabajar de manera colaborativa.</li>
+                  </ul>
+                  <p>Sin embargo, también es importante considerar aspectos relacionados con la seguridad y privacidad de los datos almacenados. La computación en la nube se ha convertido en una herramienta esencial para la transformación digital de las organizaciones y el desarrollo de nuevas tecnologías.</p>
+                </div>
+                <div class="recurso-reflexion">
+                  <span class="reflexion-label">Reflexión de uso</span>
+                  <p>La IA facilitó la generación de un resumen organizado y comprensible sobre computación en la nube. Después de obtener el contenido inicial, se realizaron ajustes en la redacción para mejorar la claridad y reforzar el enfoque educativo. Esta experiencia permitió comprobar que la inteligencia artificial puede ser un apoyo útil para la elaboración de materiales académicos cuando se complementa con revisión humana.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad 3 — Recursos Visuales con IA -->
+      <section class="section" aria-labelledby="rv-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" style="color:rgba(56,189,248,0.3)" aria-hidden="true">03</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Actividad 3</span>
+              <h3 id="rv-heading">Recursos Visuales con Inteligencia Artificial</h3>
+            </div>
+          </div>
+
+          <div class="rv-intro reveal delay-1">
+            <p>Los siguientes recursos visuales fueron generados utilizando <strong>ChatGPT (DALL·E)</strong> como herramienta de IA. Cada imagen incluye el prompt utilizado para su creación como evidencia del proceso.</p>
+          </div>
+
+          <!-- Prompt utilizado -->
+          <div class="rv-prompt-box reveal delay-1">
+            <div class="rv-prompt-header">
+              <span class="rv-prompt-icon"></span>
+              <h4>Prompt utilizado</h4>
+              <span class="rv-prompt-tool">ChatGPT</span>
+            </div>
+            <div class="rv-prompt-tabs">
+              <button class="rv-tab active" data-tab="en"> English</button>
+              <button class="rv-tab" data-tab="es"> Español</button>
+            </div>
+            <div class="rv-prompt-content" id="rv-tab-en">
+              <blockquote class="rv-blockquote">
+                "A professional, cinematic, and photorealistic close-up portrait of a young [man/woman] looking directly at the camera, with a confident, elegant, and friendly expression. The composition should convey confidence, leadership, and professionalism, in a premium corporate photography style. Dramatic split lighting: an intense red light softly illuminates one upper side of the face, while a cool neon blue light highlights the other side of the jaw and neck, creating a modern and sophisticated contrast. Perfectly focused eyes looking straight ahead, natural and detailed skin, subtle and elegant makeup, dark and minimalist background with cinematic depth of field. High-fashion editorial aesthetic, ethereal and modern feel, ultra-realistic, 4K quality, professional lighting, clean and sophisticated frontal pose ideal for a professional profile or LinkedIn."
+              </blockquote>
+            </div>
+            <div class="rv-prompt-content hidden-tab" id="rv-tab-es">
+              <blockquote class="rv-blockquote">
+                "Un retrato de primer plano profesional, cinematográfico y fotorrealista de un/una joven mirando directamente a la cámara, con una expresión segura, elegante y amigable. La composición debe transmitir confianza, liderazgo y profesionalismo, en un estilo de fotografía corporativa premium. Iluminación dividida dramática: una intensa luz roja ilumina suavemente un lado superior del rostro, mientras que una fría luz azul neón resalta el otro lado de la mandíbula y el cuello, creando un contraste moderno y sofisticado. Ojos perfectamente enfocados mirando al frente, piel natural y detallada, maquillaje sutil y elegante, fondo oscuro y minimalista con profundidad de campo cinematográfica. Estética editorial de alta moda, sensación etérea y moderna, ultra-realista, calidad 4K, iluminación profesional, pose frontal limpia y sofisticada, ideal para un perfil profesional o LinkedIn."
+              </blockquote>
+            </div>
+          </div>
+
+          <!-- Imágenes generadas -->
+          <div class="rv-images-grid reveal delay-2">
+
+            <!-- Imagen 1 — Hombre -->
+            <div class="rv-img-card">
+              <div class="rv-img-badge">
+                <span> Generado con IA</span>
+                <span class="rv-img-num">Recurso 01</span>
+              </div>
+              <div class="rv-img-wrapper">
+                <img
+                  src="img_santiago_ia.jpg"
+                  alt="Retrato profesional masculino generado con inteligencia artificial — ChatGPT"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <!-- Imagen 2 — Mujer -->
+            <div class="rv-img-card">
+              <div class="rv-img-badge">
+                <span> Generado con IA</span>
+                <span class="rv-img-num">Recurso 02</span>
+              </div>
+              <div class="rv-img-wrapper">
+                <img
+                  src="img_camila_ia.png"
+                  alt="Retrato profesional femenino generado con inteligencia artificial — ChatGPT DALL·E. Iluminación dramática roja y azul sobre fondo oscuro."
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+          </div><!-- /rv-images-grid -->
+
+        </div>
+      </section>
+
+      <!-- Actividad 4 — Programación Creativa con IA -->
+      <section class="section section-alt" aria-labelledby="f2-act4-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" style="color:rgba(56,189,248,0.3)" aria-hidden="true">04</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Actividad 4</span>
+              <h3 id="f2-act4-heading">Programación Creativa con IA — Juego en Scratch</h3>
+            </div>
+          </div>
+
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase2-dim);color:var(--fase2-color);border-color:rgba(56,189,248,0.25)">Actividad 4</span>
+              <span class="activity-tool">Scratch · ChatGPT</span>
+            </div>
+
+            <!-- Prompt utilizado -->
+            <div class="recurso-texto" style="margin-bottom:2rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Prompt utilizado en ChatGPT</span>
+                <h4 style="font-size:1rem;margin:0;">Diseño del juego</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <div class="out-section">
+                  <p><strong>Rol:</strong> Actúa como un diseñador de actividades educativas y programador experto en Scratch.</p>
+                  <p><strong>Contexto:</strong> Necesito crear un juego sencillo e interactivo para estudiantes utilizando Scratch.</p>
+                  <p><strong>Instrucción:</strong> Genera una idea de un juego donde los usuarios deban encontrar objetos ocultos en una escena. Sugiere personajes, escenarios y mensajes para hacer la actividad entretenida y educativa.</p>
+                  <p><strong>Formato:</strong> Presenta la información de forma clara y organizada para facilitar su desarrollo en Scratch.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resultado generado por la IA -->
+            <div class="recurso-texto" style="margin-bottom:2rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Resultado generado por la IA</span>
+                <h4 style="font-size:1rem;margin:0;">Idea del juego</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <p>La IA sugirió crear un juego de búsqueda de objetos ocultos en el que el usuario debe encontrar diferentes elementos dentro de un escenario. También propuso utilizar mensajes de felicitación cuando se encuentren los objetos y una pantalla final al completar la actividad.</p>
+              </div>
+            </div>
+
+            <!-- Proceso creativo -->
+            <div class="recurso-texto" style="margin-bottom:2rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Proceso creativo</span>
+                <h4 style="font-size:1rem;margin:0;">Desarrollo paso a paso</h4>
+              </div>
+              <div class="recurso-body">
+                <div class="out-section">
+                  <h6 class="out-h3">1. Planeación</h6>
+                  <p>Se eligió la temática de búsqueda de objetos porque es una actividad sencilla e interactiva para los usuarios.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">2. Generación de ideas con IA</h6>
+                  <p>Se utilizó ChatGPT para obtener sugerencias sobre el diseño general del juego, los escenarios y los mensajes que aparecerían durante la actividad.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">3. Desarrollo en Scratch</h6>
+                  <p>Se seleccionaron los personajes y fondos necesarios para el proyecto y se programó la interacción con los objetos.</p>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">4. Pruebas y ajustes</h6>
+                  <p>Se realizaron pruebas para verificar el correcto funcionamiento del juego y se hicieron ajustes en la ubicación de los objetos y los mensajes mostrados al usuario.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Herramientas utilizadas -->
+            <div class="out-section" style="margin-bottom:2rem;">
+              <h6 class="out-h3">Herramientas utilizadas</h6>
+              <div class="tools-chips" style="margin-top:0.75rem;">
+                <a href="https://scratch.mit.edu/" target="_blank" rel="noopener" class="meta-chip mc-tool" style="text-decoration:none;">Scratch</a>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener" class="meta-chip mc-tool" style="text-decoration:none;">ChatGPT</a>
+              </div>
+            </div>
+
+            <!-- Juego embebido -->
+            <div class="out-section" style="margin-bottom:2rem;">
+              <h6 class="out-h3" style="margin-bottom:1rem;">Juego interactivo</h6>
+              <div class="scratch-wrapper">
+                <iframe src="https://scratch.mit.edu/projects/1312641272/embed"
+                  allowtransparency="true" width="485" height="402"
+                  frameborder="0" scrolling="no" allowfullscreen
+                  title="Juego Scratch — Búsqueda de objetos ocultos" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <!-- Instrucciones de uso -->
+            <div class="recurso-texto" style="margin-bottom:2rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Instrucciones de uso</span>
+                <h4 style="font-size:1rem;margin:0;">¿Cómo jugar?</h4>
+              </div>
+              <div class="recurso-body">
+                <ol class="recurso-list" style="list-style:decimal;padding-left:1.4rem;">
+                  <li>Haz clic en la bandera verde para iniciar el juego.</li>
+                  <li>Observa cuidadosamente el escenario.</li>
+                  <li>Busca los 10 objetos ocultos que se encuentran en la imagen.</li>
+                  <li>Cuando encuentres un objeto, haz clic sobre él.</li>
+                  <li>Cada objeto encontrado desaparecerá o será marcado como encontrado.</li>
+                  <li>Continúa buscando hasta encontrar los 10 objetos.</li>
+                  <li>Al completar la búsqueda de todos los objetos, aparecerá un mensaje de felicitación.</li>
+                  <li>¡Has ganado el juego!</li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- Reflexión -->
+            <div class="recurso-reflexion">
+              <span class="reflexion-label">Reflexión sobre el uso de IA</span>
+              <p>La inteligencia artificial ayudó a generar la idea inicial del proyecto y a organizar los elementos necesarios para desarrollarlo. Esto permitió ahorrar tiempo en la planificación y concentrarse en la construcción y programación del juego en Scratch.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividad 5 — Ejercicio de Personalización del Aprendizaje -->
+      <section class="section" aria-labelledby="f2-act5-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" style="color:rgba(56,189,248,0.3)" aria-hidden="true">05</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase2-color)">Actividad 5</span>
+              <h3 id="f2-act5-heading">Ejercicio de Personalización del Aprendizaje con IA</h3>
+            </div>
+          </div>
+
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase2-dim);color:var(--fase2-color);border-color:rgba(56,189,248,0.25)">Actividad 5</span>
+              <span class="activity-tool">ChatGPT</span>
+            </div>
+
+            <!-- Descripción -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Descripción</span>
+                <h4 style="font-size:1rem;margin:0;">Personalización con IA</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <p>Para esta actividad se utilizó Inteligencia Artificial para generar ejercicios adaptados al nivel de aprendizaje del estudiante. La IA permitió crear preguntas acordes con los conocimientos básicos del tema, facilitando una evaluación personalizada.</p>
+              </div>
+            </div>
+
+            <!-- Prompt utilizado -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Evidencia del Prompt Utilizado</span>
+                <h4 style="font-size:1rem;margin:0;">Prompt</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <blockquote class="rv-blockquote" style="margin-top:0.5rem;">
+                  Actúa como un docente experto en programación para estudiantes principiantes. Genera una evaluación de 5 preguntas sobre HTML básico, con preguntas de selección múltiple, nivel fácil y una única respuesta correcta por pregunta.
+                </blockquote>
+              </div>
+            </div>
+
+            <!-- Evaluación generada -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Ejemplo de Evaluación Generada por IA</span>
+                <h4 style="font-size:1rem;margin:0;">Tema: HTML Básico</h4>
+                <span class="recurso-tool">ChatGPT</span>
+              </div>
+              <div class="recurso-body">
+                <div class="out-section" style="margin-bottom:1.2rem;">
+                  <h6 class="out-h3">1. ¿Qué etiqueta se utiliza para crear un párrafo?</h6>
+                  <ul class="recurso-list" style="list-style:none;padding-left:0;">
+                    <li>a) <code>&lt;div&gt;</code></li>
+                    <li style="color:var(--fase2-color);font-weight:600;">b) <code>&lt;p&gt;</code> ✅</li>
+                    <li>c) <code>&lt;h1&gt;</code></li>
+                    <li>d) <code>&lt;br&gt;</code></li>
+                  </ul>
+                </div>
+                <div class="out-section" style="margin-bottom:1.2rem;">
+                  <h6 class="out-h3">2. ¿Qué etiqueta se utiliza para crear un enlace?</h6>
+                  <ul class="recurso-list" style="list-style:none;padding-left:0;">
+                    <li style="color:var(--fase2-color);font-weight:600;">a) <code>&lt;a&gt;</code> ✅</li>
+                    <li>b) <code>&lt;img&gt;</code></li>
+                    <li>c) <code>&lt;link&gt;</code></li>
+                    <li>d) <code>&lt;button&gt;</code></li>
+                  </ul>
+                </div>
+                <div class="out-section" style="margin-bottom:1.2rem;">
+                  <h6 class="out-h3">3. ¿Qué etiqueta contiene el contenido visible de la página?</h6>
+                  <ul class="recurso-list" style="list-style:none;padding-left:0;">
+                    <li>a) <code>&lt;head&gt;</code></li>
+                    <li>b) <code>&lt;title&gt;</code></li>
+                    <li style="color:var(--fase2-color);font-weight:600;">c) <code>&lt;body&gt;</code> ✅</li>
+                    <li>d) <code>&lt;meta&gt;</code></li>
+                  </ul>
+                </div>
+                <div class="out-section" style="margin-bottom:1.2rem;">
+                  <h6 class="out-h3">4. ¿Qué etiqueta se utiliza para insertar una imagen?</h6>
+                  <ul class="recurso-list" style="list-style:none;padding-left:0;">
+                    <li>a) <code>&lt;src&gt;</code></li>
+                    <li>b) <code>&lt;image&gt;</code></li>
+                    <li style="color:var(--fase2-color);font-weight:600;">c) <code>&lt;img&gt;</code> ✅</li>
+                    <li>d) <code>&lt;picture&gt;</code></li>
+                  </ul>
+                </div>
+                <div class="out-section">
+                  <h6 class="out-h3">5. ¿Qué significa HTML?</h6>
+                  <ul class="recurso-list" style="list-style:none;padding-left:0;">
+                    <li style="color:var(--fase2-color);font-weight:600;">a) Hyper Text Markup Language ✅</li>
+                    <li>b) High Text Machine Language</li>
+                    <li>c) Hyper Tool Markup Language</li>
+                    <li>d) Home Text Markup Language</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Objetivo pedagógico -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Objetivo Pedagógico</span>
+                <h4 style="font-size:1rem;margin:0;">Meta de aprendizaje</h4>
+              </div>
+              <div class="recurso-body">
+                <p>Personalizar el proceso de aprendizaje mediante el uso de IA, generando ejercicios acordes al nivel del estudiante para fortalecer los conocimientos básicos de desarrollo web y evaluar la comprensión de conceptos fundamentales de HTML.</p>
+              </div>
+            </div>
+
+            <!-- Reflexión -->
+            <div class="recurso-reflexion">
+              <span class="reflexion-label">Reflexión</span>
+              <p>La IA facilita la creación rápida de actividades educativas adaptadas a las necesidades del estudiante, permitiendo reforzar temas específicos y promover un aprendizaje más dinámico y personalizado.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-nav">
+        <div class="container"><div class="bnav-inner">
+          <button class="bnav-btn bnav-top-btn" data-show="portada"> Inicio</button>
+          <button class="bnav-btn bnav-f1"      data-show="fase1">← Fase 1</button>
+          <button class="bnav-btn bnav-f3"      data-show="fase3">Fase 3 →</button>
+          <button class="bnav-btn bnav-f4"      data-show="fase4">Fase 4 →</button>
+        </div></div>
+      </div>
+    </div><!-- /fase2-block -->
+
+
+    <!-- 
+         FASE 3
+     -->
+    <div id="fase3-block" class="sec-block sec-hidden" data-block="fase3">
+
+      <div class="fase-banner fase-banner-3">
+        <div class="container">
+          <span class="fase-num" aria-hidden="true">F3</span>
+          <div>
+            <p class="fase-label">Fase 3</p>
+            <h2 class="fase-banner-title">Proyecto en Scratch</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marco conceptual -->
+      <!-- Actividad 1 — Documento PDF Embebido -->
+<section id="f3-pdf" class="section" aria-labelledby="f3pdf-heading">
+  <div class="container">
+
+    <div class="act-header reveal">
+      <div class="act-num" aria-hidden="true">01</div>
+
+      <div class="act-title-block">
+        <span class="act-label" style="color:var(--fase3-color)">Actividad 1</span>
+        <h3 id="f3pdf-heading">Documento sobre Scratch</h3>
+      </div>
+    </div>
+
+    <div class="activity-card reveal delay-1">
+
+      <div class="activity-top">
+        <span class="activity-tag"
+          style="background:var(--fase3-dim);
+          color:var(--fase3-color);
+          border-color:rgba(249,115,22,0.25)">
+          Actividad 1
+        </span>
+
+        <span class="activity-tool">PDF Interactivo</span>
+      </div>
+
+      <p class="activity-desc">
+        En esta actividad se presenta un documento académico sobre Scratch,
+        donde se explican sus fundamentos, tipos de bloques, creación de personajes,
+        escenarios y ejemplos de proyectos educativos interactivos.
+      </p>
+
+      <!-- PDF EMBEBIDO -->
+      <div class="pdf-wrapper">
+        <iframe
+          src="Scratch.pdf"
+          title="Documento Scratch"
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <!-- Enlace a Scratch -->
+      <a href="https://scratch.mit.edu" target="_blank" rel="noopener noreferrer" class="tool-link-btn">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="flex-shrink:0">
+          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/>
+          <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" stroke-width="1.4"/>
+          <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" stroke-width="1.4"/>
+          <line x1="1" y1="5" x2="15" y2="5" stroke="currentColor" stroke-width="1.4"/>
+          <line x1="1" y1="11" x2="15" y2="11" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+        <span class="tool-link-url">https://scratch.mit.edu</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="flex-shrink:0">
+          <circle cx="6.5" cy="6.5" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="10" y1="10" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+      <!-- Ejercicios básicos -->
+      <section id="f3-ejercicios" class="section section-alt" aria-labelledby="f3e-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">02</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase3-color)">Actividad 2</span>
+              <h3 id="f3e-heading">Ejercicios básicos en Scratch</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase3-dim);color:var(--fase3-color);border-color:rgba(249,115,22,0.25)">Actividad 2</span>
+              <span class="activity-tool">Scratch</span>
+            </div>
+
+            <!-- Objetivo pedagógico -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Objetivo pedagógico</span>
+                <h4 style="font-size:1rem;margin:0;">Conversación entre personajes</h4>
+                <span class="recurso-tool">Scratch</span>
+              </div>
+              <div class="recurso-body">
+                <p>Comprender el funcionamiento básico de la programación por bloques en Scratch mediante la creación de una conversación entre personajes, utilizando eventos, movimientos, tiempos de espera y mensajes. Esta actividad fortalece el pensamiento lógico, la secuenciación de instrucciones y la comprensión de cómo coordinar acciones entre diferentes objetos dentro de un programa.</p>
+
+                <h6 class="out-h3" style="margin-top:1.2rem;">Competencias desarrolladas</h6>
+                <ul class="recurso-list">
+                  <li>Pensamiento lógico y computacional.</li>
+                  <li>Secuenciación de instrucciones.</li>
+                  <li>Uso de eventos en Scratch.</li>
+                  <li>Coordinación de acciones entre personajes.</li>
+                  <li>Creatividad en la construcción de historias interactivas.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Proyecto embebido -->
+            <div class="scratch-wrapper" style="margin-bottom:1.5rem;">
+              <iframe src="https://scratch.mit.edu/projects/1285972208/embed" allowtransparency="true"
+                width="485" height="402" frameborder="0" scrolling="no" allowfullscreen
+                title="Proyecto Scratch — Conversación entre personajes" loading="lazy"></iframe>
+            </div>
+
+            <!-- Instrucciones de uso -->
+            <div class="recurso-reflexion">
+              <span class="reflexion-label">Instrucciones de uso</span>
+              <ol class="recurso-list" style="list-style:decimal;padding-left:1.4rem;margin-top:0.5rem;">
+                <li>Haz clic en la bandera verde para comenzar la animación.</li>
+                <li>Observa cómo el personaje naranja se acerca al personaje azul.</li>
+                <li>El personaje naranja pregunta: "Hola, ¿cómo te llamas?".</li>
+                <li>El personaje azul responde: "Hola, me llamo Koda".</li>
+                <li>Luego el personaje azul pregunta: "¿Y tú?".</li>
+                <li>Finalmente, el personaje naranja responde: "Toby".</li>
+                <li>La conversación termina después de que ambos personajes se presentan.</li>
+              </ol>
+            </div>
+
+            <!-- Ejercicio 2 -->
+            <div class="recurso-texto" style="margin-top:2rem;margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Ejercicio 2</span>
+                <h4 style="font-size:1rem;margin:0;">Quiz Matemático</h4>
+                <span class="recurso-tool">Scratch</span>
+              </div>
+              <div class="recurso-body">
+                <h6 class="out-h3" style="margin-bottom:0.5rem;">Objetivo pedagógico</h6>
+                <p>Fortalecer las habilidades de cálculo mental y razonamiento lógico mediante la resolución de operaciones matemáticas básicas en un entorno interactivo desarrollado en Scratch. El estudiante debe analizar cada ejercicio, seleccionar la respuesta correcta y administrar sus vidas para alcanzar la mayor puntuación posible.</p>
+
+                <h6 class="out-h3" style="margin-top:1.2rem;">Competencias desarrolladas</h6>
+                <ul class="recurso-list">
+                  <li>Pensamiento lógico-matemático.</li>
+                  <li>Resolución de problemas.</li>
+                  <li>Cálculo mental.</li>
+                  <li>Atención y concentración.</li>
+                  <li>Toma de decisiones.</li>
+                  <li>Uso de variables (puntaje, vidas y nivel) en programación.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="scratch-wrapper" style="margin-bottom:1.5rem;">
+              <iframe src="https://scratch.mit.edu/projects/1297567151/embed" allowtransparency="true"
+                width="485" height="402" frameborder="0" scrolling="no" allowfullscreen
+                title="Quiz Matemático — Scratch" loading="lazy"></iframe>
+            </div>
+
+            <div class="recurso-reflexion">
+              <span class="reflexion-label">Instrucciones de uso — ¿Cómo jugar?</span>
+              <ol class="recurso-list" style="list-style:decimal;padding-left:1.4rem;margin-top:0.5rem;">
+                <li>Haz clic en la bandera verde para iniciar el quiz matemático.</li>
+                <li>Lee atentamente la operación matemática que aparece en pantalla.</li>
+                <li>Escribe tu respuesta en el cuadro de texto y presiona el botón de confirmar.</li>
+                <li>Si la respuesta es correcta, ganarás puntos y avanzarás en el juego.</li>
+                <li>Si la respuesta es incorrecta, perderás una vida.</li>
+                <li>Dispones de 3 vidas para completar el desafío.</li>
+                <li>Intenta responder correctamente la mayor cantidad de preguntas para obtener la puntuación más alta.</li>
+                <li>El juego termina cuando se agotan las vidas o se completan los niveles.</li>
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyecto Scratch -->
+      <section id="f3-proyecto" class="section" aria-labelledby="f3p-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">03</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase3-color)">Actividad 3</span>
+              <h3 id="f3p-heading">Proyecto Scratch (juego/historia/animación)</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase3-dim);color:var(--fase3-color);border-color:rgba(249,115,22,0.25)">Actividad 3</span>
+              <span class="activity-tool">Scratch</span>
+            </div>
+
+            <!-- Objetivo pedagógico -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Ejercicio</span>
+                <h4 style="font-size:1rem;margin:0;color:var(--white);">Historia Interactiva</h4>
+                <span class="recurso-tool">Scratch</span>
+              </div>
+              <div class="recurso-body">
+                <h6 class="out-h3" style="margin-bottom:0.4rem;">Objetivo Pedagógico</h6>
+                <p>Desarrollar habilidades de toma de decisiones, pensamiento lógico y comprensión de las consecuencias de las acciones mediante una historia interactiva creada en Scratch.</p>
+
+                <h6 class="out-h3" style="margin-top:1.2rem;">Competencias desarrolladas</h6>
+                <ul class="recurso-list">
+                  <li>Pensamiento lógico.</li>
+                  <li>Toma de decisiones.</li>
+                  <li>Resolución de problemas.</li>
+                  <li>Interacción con herramientas digitales.</li>
+                  <li>Comprensión de la relación causa-efecto.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Proyecto embebido -->
+            <div class="scratch-wrapper" style="margin-bottom:1.5rem;">
+              <iframe src="https://scratch.mit.edu/projects/1327034387/embed" allowtransparency="true"
+                width="485" height="402" frameborder="0" scrolling="no" allowfullscreen
+                title="Historia Interactiva — Scratch" loading="lazy"></iframe>
+            </div>
+
+            <!-- Instrucciones -->
+            <div class="recurso-reflexion">
+              <span class="reflexion-label">¿Cómo jugar?</span>
+              <ol class="recurso-list" style="list-style:decimal;padding-left:1.4rem;margin-top:0.5rem;">
+                <li>Haz clic en la bandera verde para iniciar el proyecto.</li>
+                <li>Lee el mensaje de bienvenida que aparece en la pantalla.</li>
+                <li>Presiona la tecla <strong>Espacio</strong> para comenzar la aventura.</li>
+                <li>Observa las instrucciones del murciélago en el bosque.</li>
+                <li>Elige un camino presionando una de las teclas de dirección:
+                  <ul class="recurso-list" style="list-style:disc;padding-left:1.2rem;margin-top:0.4rem;">
+                    <li><strong>Flecha Izquierda (←):</strong> Continúa la aventura y encuentra el tesoro.</li>
+                    <li><strong>Flecha Derecha (→):</strong> Te perderás en el bosque y terminará la aventura.</li>
+                  </ul>
+                </li>
+                <li>Observa el resultado final según la decisión tomada.</li>
+                <li>Si deseas jugar nuevamente, presiona la bandera verde y vuelve a intentarlo.</li>
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- Capturas y documentación -->
+<section id="f3-capturas" class="section section-alt" aria-labelledby="f3c-heading">
+  <div class="container">
+    <div class="act-header reveal">
+      <div class="act-num" aria-hidden="true">04</div>
+      <div class="act-title-block">
+        <span class="act-label" style="color:var(--fase3-color)">Actividad 4</span>
+        <h3 id="f3c-heading">Capturas y documentación</h3>
+      </div>
+    </div>
+
+    <div class="activity-card reveal delay-1">
+      <div class="activity-top">
+        <span class="activity-tag" style="background:var(--fase3-dim);color:var(--fase3-color);border-color:rgba(249,115,22,0.25)">Actividad 4</span>
+        <span class="activity-tool">Scratch · Documentación</span>
+      </div>
+
+      <p class="activity-desc">
+        Capturas de pantalla del proceso de desarrollo del proyecto y documentación del proceso creativo.
+      </p>
+
+      <div class="pdf-wrapper">
+        <iframe
+          src="Capturas y Documentacion.pdf"
+          title="Capturas y Documentacion"
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    </div><!-- /fase3-block -->
+
+    <!-- 
+         FASE 4
+     -->
+    <div id="fase4-block" class="sec-block sec-hidden" data-block="fase4">
+
+      <div class="fase-banner fase-banner-4">
+        <div class="container">
+          <span class="fase-num" aria-hidden="true">F4</span>
+          <div>
+            <p class="fase-label">Fase 4</p>
+            <h2 class="fase-banner-title">Prototipo en App Inventor</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marco conceptual -->
+      <section id="f4-marco" class="section" aria-labelledby="f4m-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">01</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase4-color)">Actividad 1</span>
+              <h3 id="f4m-heading">Marco conceptual de App Inventor</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase4-dim);color:var(--fase4-color);border-color:rgba(167,139,250,0.25)">Actividad 1</span>
+              <span class="activity-tool">App Inventor · Documentación</span>
+            </div>
+            <p class="activity-desc">Investigación sobre MIT App Inventor: qué es, cómo funciona, sus componentes y su aplicación en el desarrollo de aplicaciones educativas móviles.</p>
+            <div style="position:relative;width:100%;height:0;padding-top:56.25%;box-shadow:0 2px 8px 0 rgba(63,69,81,0.16);margin-top:1.2rem;margin-bottom:0.9em;overflow:hidden;border-radius:8px;">
+              <iframe loading="lazy" style="position:absolute;width:100%;height:100%;top:0;left:0;border:none;padding:0;margin:0;"
+                src="https://www.canva.com/design/DAHGyaKm5JU/0KwU7bt6O57LQFJy7meV_A/view?embed"
+                allowfullscreen="allowfullscreen" allow="fullscreen"
+                title="Marco conceptual App Inventor — Maria Camila"></iframe>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1rem;align-items:center;">
+              <a href="https://appinventor.mit.edu/" target="_blank" rel="noopener"
+                style="display:inline-flex;align-items:center;gap:0.45rem;padding:0.55rem 1.2rem;border-radius:8px;background:var(--fase4-dim);color:var(--fase4-color);border:1px solid rgba(167,139,250,0.35);font-size:0.85rem;font-weight:600;text-decoration:none;transition:background 0.2s;"
+                onmouseover="this.style.background='rgba(167,139,250,0.2)'" onmouseout="this.style.background='var(--fase4-dim)'">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                MIT App Inventor
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ejercicios -->
+      <section id="f4-ejercicios" class="section section-alt" aria-labelledby="f4e-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">02</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase4-color)">Actividad 2</span>
+              <h3 id="f4e-heading">Ejercicios en App Inventor</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase4-dim);color:var(--fase4-color);border-color:rgba(167,139,250,0.25)">Actividad 2</span>
+              <span class="activity-tool">App Inventor</span>
+            </div>
+            <p class="activity-desc">Ejercicios introductorios en App Inventor explorando componentes de interfaz, botones, etiquetas y lógica de bloques básica.</p>
+
+            <!-- Ejercicio 1 -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Ejercicio 1</span>
+                <h4 style="font-size:1rem;margin:0;">Botón con mensaje y etiqueta</h4>
+                <span class="recurso-tool">App Inventor</span>
+              </div>
+              <div class="recurso-body">
+                <p style="margin-bottom:1rem;">En el diseñador de MIT App Inventor se creó una interfaz sencilla compuesta por un botón denominado "Botón Muestra Mensaje" y una etiqueta de texto. Además, se configuró un color de fondo turquesa para mejorar la apariencia visual de la aplicación.</p>
+                <div style="position:relative;width:100%;padding-top:56.25%;border-radius:8px;overflow:hidden;">
+                  <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
+                    src="https://www.youtube.com/embed/ZVpV5TJHYOo?si=vCujzHVixLC9DPyC"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="contenedor-app" style="margin-top:1rem;">
+                  <a href="Mi_perimera_App.aia" download class="download-btn">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <path d="M9 3v9M5 8l4 4 4-4M3 15h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Descargar Proyecto .aia
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ejercicio 2 -->
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Ejercicio 2</span>
+                <h4 style="font-size:1rem;margin:0;">Brújula Digital</h4>
+                <span class="recurso-tool">App Inventor</span>
+              </div>
+              <div class="recurso-body">
+                <p style="margin-bottom:1rem;">La interfaz de la aplicación está compuesta por una disposición vertical que organiza los elementos de manera ordenada. Incluye una etiqueta con el título "Brújula Digital", una segunda etiqueta para mostrar la dirección en grados, una imagen de una brújula y un Sensor de Orientación que permite detectar la posición del dispositivo en tiempo real.</p>
+                <div style="position:relative;width:100%;padding-top:56.25%;border-radius:8px;overflow:hidden;">
+                  <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
+                    src="https://www.youtube.com/embed/3vpheVFigp4?si=RHGEFDUM8S2b6O-v"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="contenedor-app" style="margin-top:1rem;">
+                  <a href="Brjula.aia" download class="download-btn">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <path d="M9 3v9M5 8l4 4 4-4M3 15h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Descargar Proyecto .aia
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prototipo -->
+      <section id="f4-prototipo" class="section" aria-labelledby="f4p-heading">
+        <div class="container">
+          <div class="act-header reveal">
+            <div class="act-num" aria-hidden="true">03</div>
+            <div class="act-title-block">
+              <span class="act-label" style="color:var(--fase4-color)">Actividad 3</span>
+              <h3 id="f4p-heading">Prototipo de aplicación educativa</h3>
+            </div>
+          </div>
+          <div class="activity-card reveal delay-1">
+            <div class="activity-top">
+              <span class="activity-tag" style="background:var(--fase4-dim);color:var(--fase4-color);border-color:rgba(167,139,250,0.25)">Actividad 3</span>
+              <span class="activity-tool">App Inventor</span>
+            </div>
+            <p class="activity-desc">Aplicación móvil educativa con interacción con el usuario y contenido educativo relacionado con la materia, desarrollada en MIT App Inventor.</p>
+
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Aplicación 1</span>
+                <h4 style="font-size:1rem;margin:0;">Interacción con el usuario</h4>
+                <span class="recurso-tool">App Inventor</span>
+              </div>
+              <div class="recurso-body">
+                <div style="position:relative;width:100%;padding-top:56.25%;border-radius:8px;overflow:hidden;margin-top:0.75rem;">
+                  <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
+                    src="https://www.youtube.com/embed/1MwMloCtk58?si=So00mRJnkI-QPf5S"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="contenedor-app" style="margin-top:1rem;">
+                  <a href="SalonBelleza.aia" download class="download-btn">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <path d="M9 3v9M5 8l4 4 4-4M3 15h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Descargar Proyecto .aia
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="recurso-texto" style="margin-bottom:1.5rem;">
+              <div class="recurso-header">
+                <span class="recurso-num">Aplicación 2</span>
+                <h4 style="font-size:1rem;margin:0;">Interacción con el usuario</h4>
+                <span class="recurso-tool">App Inventor</span>
+              </div>
+              <div class="recurso-body">
+                <div style="position:relative;width:100%;padding-top:56.25%;border-radius:8px;overflow:hidden;margin-top:0.75rem;">
+                  <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
+                    src="https://www.youtube.com/embed/iXmVtHrkhlw?si=y2_oMce5YVZEwRZL"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="contenedor-app" style="margin-top:1rem;">
+                  <a href="E50_MostrarListaTinyDB.aia" download class="download-btn">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <path d="M9 3v9M5 8l4 4 4-4M3 15h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Descargar Proyecto .aia
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Capturas y explicación -->
+<section id="f4-capturas" class="section section-alt" aria-labelledby="f4c-heading">
+  <div class="container">
+    <div class="act-header reveal">
+      <div class="act-num" aria-hidden="true">04</div>
+      <div class="act-title-block">
+        <span class="act-label" style="color:var(--fase4-color)">Actividad 4</span>
+        <h3 id="f4c-heading">Capturas y explicación funcional</h3>
+      </div>
+    </div>
+
+    <div class="activity-card reveal delay-1">
+      <div class="activity-top">
+        <span class="activity-tag" style="background:var(--fase4-dim);color:var(--fase4-color);border-color:rgba(167,139,250,0.25)">Actividad 4</span>
+        <span class="activity-tool">App Inventor · Documentación</span>
+      </div>
+
+      <p class="activity-desc">
+        Capturas de pantalla del prototipo y explicación de sus funcionalidades principales.
+      </p>
+
+      <div class="pdf-wrapper">
+        <iframe
+          src="Capturas y explicación funcional.pdf"
+          title="Capturas y explicación funcional"
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo" aria-hidden="true">UTS</span>
+        <p class="footer-title">Portafolio Digital</p>
+        <p class="footer-course">Desarrollo de Contenidos Digitales y Multimediales</p>
+      </div>
+      <div class="footer-info">
+        <p class="footer-student">Santiago Figueroa · Camila Florez</p>
+        <p class="footer-copy">© 2026 · Tecnología en Desarrollo de Sistemas Informáticos · 5° Semestre</p>
+        <p class="footer-tech">Desarrollado con HTML5 · CSS3 · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    const navbar = document.getElementById('navbar');
+    const toggle = document.getElementById('navToggle');
+    const navLinksEl = document.getElementById('navLinks');
+
+    // Todos los bloques
+    const blocks = {
+      portada: document.getElementById('portada-block'),
+      fase1:   document.getElementById('fase1-block'),
+      fase2:   document.getElementById('fase2-block'),
+      fase3:   document.getElementById('fase3-block'),
+      fase4:   document.getElementById('fase4-block'),
+    };
+
+    let active = 'portada';
+
+    // Mostrar sección
+    function showSection(name) {
+      if (!blocks[name]) return;
+      Object.values(blocks).forEach(b => {
+        b.classList.add('sec-hidden');
+        b.classList.remove('active-block');
+      });
+      blocks[name].classList.remove('sec-hidden');
+      blocks[name].classList.add('active-block');
+      blocks[name].querySelectorAll('.reveal').forEach(el => el.classList.remove('visible'));
+      setTimeout(() => {
+        blocks[name].querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      }, 80);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      active = name;
+      document.querySelectorAll('.nav-link').forEach(a => {
+        a.classList.toggle('active', a.dataset.section === name);
+      });
+      closeMobileMenu();
+    }
+
+    // Delegación de eventos para data-show
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('[data-show]');
+      if (btn) {
+        e.preventDefault();
+        showSection(btn.dataset.show);
+      }
+    });
+
+    // Nav links — solo los que NO son botones de fase
+    document.querySelectorAll('.nav-link[data-section]:not(.nav-fase-btn)').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        showSection(link.dataset.section);
+      });
+    });
+
+    // Dropdowns de fases
+    function closeAllDDs() {
+      document.querySelectorAll('.nav-dd-menu').forEach(m => m.classList.remove('dd-open'));
+      document.querySelectorAll('.nav-dd-wrap').forEach(w => w.classList.remove('dd-open'));
+    }
+
+    document.querySelectorAll('.nav-fase-btn').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        e.stopPropagation();
+        const wrap   = btn.closest('.nav-dd-wrap');
+        const menu   = wrap.querySelector('.nav-dd-menu');
+        const isOpen = wrap.classList.contains('dd-open');
+        closeAllDDs();
+        if (!isOpen) {
+          wrap.classList.add('dd-open');
+          menu.classList.add('dd-open');
+        }
+      });
+    });
+
+    document.querySelectorAll('.nav-dd-menu a').forEach(item => {
+      item.addEventListener('click', e => {
+        e.preventDefault();
+        const section = item.dataset.section;
+        const anchor  = item.getAttribute('href');
+        const needs   = active !== section;
+        if (needs) showSection(section);
+        closeAllDDs();
+        closeMobileMenu();
+        setTimeout(() => {
+          document.querySelector(anchor)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, needs ? 300 : 0);
+      });
+    });
+
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.nav-dd-wrap')) closeAllDDs();
+    });
+
+    // Navbar scroll
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile menu
+    function closeMobileMenu() {
+      navLinksEl.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+
+    toggle.addEventListener('click', () => {
+      const isOpen = navLinksEl.classList.toggle('open');
+      toggle.classList.toggle('active', isOpen);
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Reveal portada al cargar
+    setTimeout(() => {
+      document.querySelectorAll('#portada-block .reveal').forEach(el => el.classList.add('visible'));
+    }, 100);
+
+    // Tabs de prompt (rv-tabs)
+    document.querySelectorAll('.rv-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const tabId = tab.dataset.tab;
+        tab.closest('.rv-prompt-box').querySelectorAll('.rv-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        tab.closest('.rv-prompt-box').querySelectorAll('.rv-prompt-content').forEach(c => c.classList.add('hidden-tab'));
+        document.getElementById('rv-tab-' + tabId).classList.remove('hidden-tab');
+      });
+    });
+  </script>
+
+</body>
+</html>
